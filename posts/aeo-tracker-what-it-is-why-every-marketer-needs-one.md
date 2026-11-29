@@ -69,7 +69,7 @@ The same prompt to the same engine gives a different answer on a different day. 
 
 ### 4. The sources matter more than the score
 
-For our agency prompts ("which AI tools help agencies manage many client ad accounts"), the engines cited vendor-written "best tools" listicles far more than any product page. A score of zero did not mean "write more content". It meant "the engines trust third-party lists for this question".
+For our agency prompts ("which AI tools help agencies manage many client ad accounts"), the engines cited vendor-written "best tools" listicles far more than any product page. A score of zero did not mean "write more content". It meant "the engines trust third-party lists for this question". We answered those prompts with our own [comparison of AI tools for agencies that manage client ad accounts](https://toffu.ai/blog/best-ai-tools-agencies-client-ad-accounts), and we still need to be on the lists the engines cite.
 
 So we classify every miss into one of three types, because each needs a different fix:
 
