@@ -1,53 +1,116 @@
 ---
-title: "Toffu vs Ryze AI: Two AI Ad Agents, Two Ideas of Who Is in Charge"
-description: "Ryze AI and Toffu both run ads through an AI agent. Ryze leans toward autopilot. Toffu works for the agency. A plain comparison of plans, prices and fit."
-date: "2026-10-15"
+title: "Best Ryze AI Alternatives in 2026: 7 AI Ad Agents and PPC Tools Compared"
+seoTitle: "Best Ryze AI Alternatives (2026): 7 Tools Compared"
+description: "Seven Ryze AI alternatives compared on ad platforms, approval before changes, client workspaces and price. Checked on each vendor's own site, 30 Nov 2026."
+date: "2026-11-30"
 image: "https://raw.githubusercontent.com/toffu-ai/blog-posts/main/images/toffu-vs-ryze-ai-hero.png"
 slug: "toffu-vs-ryze-ai"
 author: "Or Arbel"
 ---
 
-Of all the tools we get compared to, Ryze AI is the closest. Both are AI agents. Both connect to Google Ads and Meta, find problems, and propose changes you approve. Both sell an agency plan. If you're looking at one, you've probably seen the other.
+*Facts checked 30 November 2026 on each vendor's own pricing and product pages, linked below. Toffu is our product, so read its row with that in mind. Prices change often; open the pricing page before you decide. This page replaces our earlier "Toffu vs Ryze AI" post.*
 
-The difference is less in the features and more in who the product is built around.
+The best Ryze AI alternatives depend on why you are leaving. If you want a PPC toolkit with rules, audits and reports for Google first, look at **Optmyzr** or **Opteo**. If your spend is mostly Meta, look at **Madgicx** or **Birch** (formerly Revealbot). If you want another AI media buyer that runs Meta and Google inside limits you set, look at **AdAmigo.ai**. If you are an agency and the hard part is many clients, team access and recurring reports, look at **Toffu**, an AI agent with a workspace per client that also works inside Claude and ChatGPT.
 
-## Ryze is built around autopilot
+## The short comparison
 
-Their homepage says it in one line: "AI runs your ads, SEO, and website. More customers on autopilot." The product has grown in that direction. Next to the ads agent there's an SEO product, a website and CRO offering, and an option to have them manage campaigns for a percentage of spend. For Shopify stores there's a done-for-you CRO service starting at $1,499 a month.
+| Tool | What it is | Ad platforms | Before a change | Price (checked 30 Nov 2026) |
+|---|---|---|---|---|
+| Ryze AI (the baseline) | AI agent for ads, plus SEO and Shopify CRO products | Google, Meta, TikTok, LinkedIn, Microsoft, plus Shopify and GA4 | "Approval controls on every change" | Paid Ads $89 a month (3 workspaces); Agency $279 a month (unlimited client workspaces, 3,000 credits, white label); 7-day trial |
+| Optmyzr | PPC optimization toolkit with an AI assistant (Sidekick) and MCP access | Google, Microsoft, Amazon, Meta, LinkedIn, Yahoo! Japan | "Staged Change Review with Policy Guardrails" | From $209 a month; tiers by ad spend; Enterprise custom |
+| Opteo | Google-first PPC toolkit: recommendations, monitoring, reports | Google, Microsoft, Meta, LinkedIn, TikTok | You review each recommendation and push it with one click | Basic $129 (10 accounts), Professional $249 (25), Agency $499 (75) a month |
+| Madgicx | Meta ads platform with an AI Marketer | Meta first; MCP adds Google Ads read only | "Prepares budget changes you can approve" | From $45 a month under $1K spend, up to $329 at $20K-$30K; 7-day trial |
+| Birch (formerly Revealbot) | Rule-based automation with AI suggestions | Meta, Google, TikTok, Snapchat | "AI assists, you decide"; rules run on their own once you set them | Essential $49, Pro $99 a month up to $10K spend; 14-day trial |
+| AdAmigo.ai | AI media buyer for Meta and Google | Meta, Google | Approve changes one by one, or turn on auto-apply within your limits | Entry $99, Unlimited $349 a month per workspace; 7-day trial |
+| **Toffu (ours)** | AI marketing agent for agencies, also an MCP server | Google, Meta, Microsoft, LinkedIn, TikTok, Reddit, Pinterest, X Ads, DV360, ChatGPT Ads | Each change is a preview that runs only after you confirm; budget and status changes can be undone for 24 hours | Free plan (500 one-time credits); $100, $200, $500 a month; Agency $300 per client per month |
 
-That's a clear offer for a business owner who wants marketing handled. It's a less natural fit for an agency, whose job is to be the one handling it.
+Sources: [Ryze AI pricing](https://www.get-ryze.ai/pricing), [Optmyzr pricing](https://www.optmyzr.com/pricing/), [Opteo](https://opteo.com), [Opteo pricing](https://opteo.com/pricing), [Madgicx](https://madgicx.com), [Madgicx pricing](https://madgicx.com/pricing), [Madgicx MCP](https://madgicx.com/mcp), [Birch](https://bir.ch), [Birch pricing](https://bir.ch/pricing), [AdAmigo.ai](https://www.adamigo.ai), [AdAmigo.ai pricing](https://www.adamigo.ai/pricing), [Toffu pricing](https://toffu.ai/pricing).
 
-The pricing is public and easy to read, which I like. Paid Ads is $89 a month. The Agency plan is $279 a month, with unlimited workspaces, 3,000 credits and white label. Both have a 7-day trial. You can see the details on the [Ryze pricing page](https://www.get-ryze.ai/pricing).
+## What Ryze AI is today
 
-## Toffu is built around the agency team
+Ryze AI sells flat monthly plans that "never scale with ad spend". The Paid Ads plan is $89 a month and runs Google, Meta, TikTok and LinkedIn, with Meta Ads Library competitor analysis, AI creative and a Claude and ChatGPT connection. The Agency plan is $279 a month with unlimited client workspaces, 3,000 credits a month and white label (your logo, colors, domain and email sender). Every plan lists "approval controls on every change".
 
-Toffu doesn't try to replace the agency. It does the work your team would otherwise do by hand, under your name, with your approval.
+Next to ads, Ryze sells SEO Starter ($129), Traffic Printer with backlinks and PR placements ($599) and a done-for-you Shopify CRO service ($1,499). Its pitch is autopilot: "autonomous agents that optimize your ads, SEO, and landing pages — around the clock."
 
-In practice that means a few things. Every client gets a separate workspace, and the agent in one client's session can't reach another client's accounts. Each team member sees only their assigned clients, and every query and action goes into an audit log. Toffu is SOC 2 Type II certified. Reports and decks come out in the agency's branding. Clients can ask about their own numbers on WhatsApp, without you on call at 10pm.
+So people look for alternatives for three reasons. They want a deeper PPC toolkit than an autopilot, they want a tool built around one platform they spend most on, or they run an agency and want the work to stay with their team, under their process, per client.
 
-And the work stays yours. You ask, in English or Hebrew, "Find search terms that spent over ₪200 last month with no conversions for all my clients, and add them as negatives." Toffu pulls the data, lists the terms per client, and adds them only after you approve.
+## Want a PPC toolkit, not an autopilot
 
-## Price and scale
+**Optmyzr** is the broadest search toolkit in this list. It covers Google, Microsoft, Amazon, Meta, LinkedIn and Yahoo! Japan, with rule engines, audits and reports. Every plan now includes Sidekick, an AI assistant, and MCP access so you can query Optmyzr from Claude or ChatGPT. Its plans list "staged change review with policy guardrails". It starts at $209 a month and the tier depends on ad spend.
 
-Ryze is cheaper to start. At $89 for one person running their own ads, it's hard to beat.
+**Opteo** is the simpler, cheaper one. It finds improvements across Google, Microsoft, Meta, LinkedIn and TikTok, and you "review each one, then decide whether to push it live". It prices by number of accounts and spend: Basic $129 for 10 accounts up to $25,000 spend a month, Agency $499 for 75 accounts up to $250,000.
 
-For agencies the math is different. Toffu has a free plan, then $100, $200 and $500 a month, and a custom agency plan for agencies with 5 to 500+ clients. Ryze's agency plan is a flat $279 with a credit cap. Run both against your real client count and your real usage before you decide. A flat price with credits can be the better deal or the worse one, depending on how much work you send through it.
+Both are strong when your team already knows what good looks like and wants faster execution on the accounts it runs.
 
-## Side by side
+## Spend is mostly Meta
 
-| | Ryze AI | Toffu |
-|---|---|---|
-| Core idea | Marketing on autopilot | An AI teammate for the agency |
-| Ad platforms | Google, Meta, TikTok, LinkedIn, Microsoft | Google, Meta, LinkedIn, Microsoft, TikTok, Reddit |
-| Also sells | SEO, CRO, managed campaigns | Reports and decks, client chat on WhatsApp, analytics |
-| Client separation | Workspaces | Isolated workspace per client, role-based access, audit log |
-| Entry price | $89 a month | Free plan, then $100 a month |
-| Agency plan | $279 a month, 3,000 credits | Custom |
+**Madgicx** is built for Facebook and Instagram. Its AI Marketer audits the account and "prepares budget changes you can approve". Price follows ad spend: $45 a month under $1,000 spend, $329 at $20,000-$30,000. Its MCP server lets Claude or ChatGPT read and change Meta, and read Google Ads.
 
-## Which one to choose
+**Birch**, formerly Revealbot, is rules first. You set conditions and Birch acts on Meta, Google, TikTok and Snapchat. Its AI "analyzes your setup and recommends actions", and you can set up rules from Claude or ChatGPT. Essential is $49 a month (no automated rules) and Pro is $99, both up to $10,000 spend.
 
-Ryze makes sense for a business owner or a solo marketer who wants one tool to run ads and SEO with as little involvement as possible, at a low monthly price.
+## Want another AI media buyer
 
-Toffu makes sense for an agency that wants to keep doing the work for clients, just with much less manual effort. That's especially true if you need strict separation between clients, branded reports, or answers for clients outside office hours.
+**AdAmigo.ai** is the closest to Ryze's ads product. It "designs, launches and optimizes your Meta and Google ads every day, inside the limits you set". Each proposed change comes with what it does and why. You approve them one by one or turn on auto-apply. You can group accounts into workspaces and apply one instruction to many accounts. It is $99 a month per workspace (1 Meta and 1 Google account, 2 recommendations a day) or $349 for unlimited recommendations and auto-apply.
 
-The fastest way to tell is to run a real task. Connect one client to Toffu on the [free plan](https://toffu.ai/pricing) and ask for the search terms report above. More on the agency setup is on [toffu.ai/agencies](https://toffu.ai/agencies).
+## Run many clients: an agent with a workspace per client
+
+This is where Toffu fits, and it is the reason we built it. Ryze and AdAmigo.ai lean toward the AI running the account. Toffu is built for the agency team that keeps doing the work for clients, with the agent doing the manual parts.
+
+Each client has its own workspace with its own connected accounts, history and memory. A client workspace sees only the ad accounts granted to it, so one client's chat cannot reach another client's account. Recurring work runs as scheduled tasks: a weekly report, a morning check that messages you only when something is wrong. You ask from the app, Slack or WhatsApp. If your team prefers Claude or ChatGPT, Toffu is also an MCP server for every platform it connects. Changes are always a preview first; the limits are on the [approvals page](https://toffu.ai/mcp/approvals).
+
+### A real run on public data
+
+Ryze's Paid Ads plan lists Meta Ads Library competitor analysis, so we ran the same kind of job in Toffu on 30 November 2026. The data is public: Allbirds' US ads in the Meta Ad Library. The run took about 30 seconds and changed nothing.
+
+```
+Use the Meta Ad Library (public data). Find the ads Allbirds is running right now
+in the US. Give me: how many active ads, the main offers or angles, which formats,
+and the longest-running ad with its start date. Then give 3 concrete creative ideas
+a competitor could test against them. Read-only, do not change anything.
+```
+
+Toffu pulled 60 active ads (the first two pages of results), saved them as a CSV, counted them in a script, and answered:
+
+```
+Main angles
+- Black Friday discounts: 37 of 60 mention Black Friday, and about half show a
+  percent off ("Up to 70% Off", Wool Cruisers 40% off, Tree Runner NZ 30% off).
+- Price-point hooks: "Under $40", Slides at $16.50, some framed as gifts.
+- Product and comfort ads, not discounted: Cruiser, Dasher NZ, Wool Runner NZ
+  Waterproof.
+- CTA: "Shop now" on 58 of 60 ads.
+
+Formats: video 45, image 10, dynamic creative 3, catalog 1, carousel 1.
+
+Longest-running: the earliest start date is Oct 27, 2026 (Men's Dasher NZ ads).
+Every ad started in the last 5 weeks, so this is a seasonal push with no
+evergreen ads.
+
+Caveat: the Ad Library gives start dates but no spend or performance data.
+"Longest-running" means the earliest start date among active ads, not the best
+performer.
+```
+
+It then gave three tests a competitor could run: a full-price "cost per wear" video for shoppers tired of discounts after Black Friday, a fixed-price gift bundle with a delivery-date promise, and a carousel of real customer reviews, because Allbirds runs only one carousel. In an agency workspace you would save this as a weekly scheduled task for each client.
+
+## Who should pick what
+
+- **Stay with Ryze AI** if you want one flat-price product for ads, SEO and store CRO, and you are happy for the AI to drive.
+- **Pick Optmyzr** if you run search at scale across Google, Microsoft and Amazon and want rules, audits and an AI assistant on top.
+- **Pick Opteo** if you want clear Google-first recommendations you push one by one, priced by account count.
+- **Pick Madgicx** if Meta is most of your spend and you want an AI that flags tired creative and prepares budget changes.
+- **Pick Birch** if you think in rules and want them to run on Meta, Google, TikTok and Snapchat.
+- **Pick AdAmigo.ai** if you want an AI media buyer for Meta and Google with a choice between approval and auto-apply.
+- **Pick Toffu** if you are an agency and the hard part is many clients, team access, and reports and checks that run every week without anyone opening a chat.
+
+## Questions
+
+**Is there a cheaper Ryze AI alternative?** Birch Essential is $49 a month and Madgicx starts at $45 a month under $1,000 spend. Toffu has a free plan with 500 one-time credits.
+
+**Which Ryze AI alternatives work inside ChatGPT and Claude?** Optmyzr, Madgicx, Birch and Toffu all offer MCP access. Ryze AI includes it on every plan too.
+
+**Which one is built for agencies?** Ryze AI's Agency plan ($279 a month) and Toffu ($300 per client per month) both give each client its own workspace. Opteo's Agency plan covers 75 accounts. Optmyzr's higher tiers have unlimited ad accounts.
+
+**Which one asks before it changes anything?** Each tool has an approval step. The difference is the default. Opteo and Toffu change nothing until you push or confirm. AdAmigo.ai and Birch can act on their own once you turn on auto-apply or rules.
+
+To try Toffu, the [free plan](https://toffu.ai/pricing) is enough to connect one client, ask for last month's results across its channels, and set that report to go out every Monday. More on how [agencies use Toffu](https://toffu.ai/agencies), our list of [AI tools for agencies that manage client ad accounts](https://toffu.ai/blog/best-ai-tools-agencies-client-ad-accounts), and the [Adspirer alternatives](https://toffu.ai/blog/toffu-vs-adspirer) for MCP-first tools.
