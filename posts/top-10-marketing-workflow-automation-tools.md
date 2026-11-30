@@ -237,6 +237,28 @@ Marketing automation is evolving toward:
 - Cross-channel orchestration
 - Predictive customer behavior
 
+## Questions people ask about marketing workflow automation
+
+### What's the best marketing automation platform for setting up campaigns and workflows?
+
+It depends on where the campaign runs. For email and CRM journeys (nurture sequences, lead scoring, lifecycle emails), use a marketing hub such as HubSpot Marketing Hub or ActiveCampaign from the list above. For ecommerce email and SMS, Klaviyo. For moving data between apps when something happens, Zapier or n8n (see [n8n vs Zapier, with prices checked](/blog/zapier-vs-n8n)). For paid campaigns in Google Ads, Meta and the other ad platforms, an AI agent such as Toffu builds the campaign in the ad account from a brief and asks you to approve each change before it runs.
+
+### What are the applications of workflow automation in marketing?
+
+The common ones, roughly in the order teams automate them:
+
+1. **Lead routing:** a form or lead ad fills in, and the lead lands in the CRM and in the right person's Slack channel.
+2. **Nurture emails:** a sequence starts when a contact downloads, signs up or goes quiet.
+3. **Reporting:** a weekly report pulls numbers from the ad platforms and analytics and sends a summary.
+4. **Spend and pacing alerts:** a daily check warns when a campaign overspends or its cost per conversion jumps.
+5. **Content publishing:** an approved post goes out to several channels on a schedule.
+
+The first two are classic trigger-and-action workflows. Reporting and alerts are analysis on a schedule, which is where an AI agent saves more time than a node-based builder.
+
+### How do I pick between a marketing hub, a connector and an AI agent?
+
+Ask what the tool must own. A marketing hub owns your contacts and emails. A connector (Zapier, n8n, Make) owns the plumbing between apps. An AI agent owns the analysis and the changes in your ad accounts and analytics. Most teams end up with one of each, so pick for the job that costs you the most hours today.
+
 ## Bottom Line
 
 Choose based on your actual needs, not feature lists. Success comes from implementation, not tool selection.

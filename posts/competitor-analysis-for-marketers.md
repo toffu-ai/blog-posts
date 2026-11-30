@@ -230,6 +230,28 @@ The [create content gap analysis playbook](https://toffu.ai/playbooks/create-con
 
 ---
 
+## Questions people ask about competitor analysis
+
+### How do you do a competitive analysis?
+
+In five steps: write down the decisions the analysis must inform; list your direct, indirect and search competitors; collect the same data for each (pricing, positioning, keywords, ads, reviews); compare them in one table or framework; and turn each finding into an action with an owner. The step-by-step section above covers each step.
+
+### What is an example of a competitive analysis?
+
+Our [Meta Ad Library research of three meal-kit brands](/blog/meta-ad-library-competitor-research) is a worked example on public data. It found 18, 45 and 19 active US ads, showed that 17 of one brand's 19 ads ran on partner and creator Pages, and found the angle none of the three used: skipping weeks or cancelling. That last line is the useful kind of output: a gap a challenger can act on.
+
+### What is competitor benchmarking, and how do you do it?
+
+Competitor benchmarking compares your numbers with your rivals' on the same metrics and the same dates. Pick metrics you can see for every brand: keywords you share and who ranks higher, active ads and their formats (Meta Ad Library, [Google Ads Transparency Center](/blog/google-ads-transparency-research)), published prices, and review ratings. Record them on one date, repeat on a fixed schedule, and track the change, not the one-time snapshot.
+
+### What goes into a competitor profile?
+
+One page per competitor with the same fields: who they sell to, the core offer and price, the main claim on their homepage, the keywords and channels they win, the ads they run now, what reviewers praise and complain about, and their likely response if you move on price or positioning. Same fields for every competitor, so you can compare across profiles.
+
+### How do you automate competitor analysis?
+
+Automate the collection, not the judgement. Put the recurring checks on a schedule (new ads, ranking changes, price-page changes) and have the results arrive where your team works, such as Slack or email. Keep a person on the "so what" step. An AI agent like Toffu can run these checks as scheduled tasks; the [content gap analysis playbook](https://toffu.ai/playbooks/create-content-gap-analysis) is one to start with.
+
 ## The Bottom Line
 
 Competitor analysis is worth doing only if it changes how you allocate resources, write content, position your product, or handle sales objections. Most programs stop at the data-collection stage and wonder why nothing changes.
