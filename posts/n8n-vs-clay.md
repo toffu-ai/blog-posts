@@ -9,9 +9,15 @@ date: "2025-05-25"
 
 Businesses today are constantly chasing efficiency, adopting more digital-first approaches as transactions become increasingly virtual. Everyone's hunting for better ways to operate, and that's where [workflow automation tools](/blog/top-10-marketing-workflow-automation-tools) come in. Two key players—n8n and Clay—have been getting a lot of attention lately. Similar but distinct, these platforms serve that massive "intent-to-optimize" market in different ways.
 
+## Clay vs n8n: the quick answer
+
+Clay and n8n do different jobs. **Clay** is a spreadsheet-like table that enriches lead and company data; its [waterfall enrichment](https://www.clay.com/waterfall-enrichment) checks 200+ data providers in turn until one returns a match. You then send the result to your CRM or outreach tool. **n8n** is a general workflow engine: a trigger starts a run, and nodes move data between apps, call APIs and run code. Pick Clay when the work is finding and enriching prospects. Pick n8n when the work is moving data between systems on a trigger or a schedule. Many sales teams use both: Clay builds the list, n8n routes the records.
+
+n8n's cloud plans are priced per workflow execution, and its self-hosted Community Edition has no license fee for internal business use. Prices checked on 30 November 2026 are in our [n8n vs Zapier comparison](/blog/zapier-vs-n8n).
+
 ## What is n8n?
 
-[n8n](https://n8n.io/) (pronounced "node-eight-node") is an open-source workflow automation tool that lets you create complex, automated workflows between various applications. With over 97,000 GitHub stars, it's clearly a developer favorite. Though n8n launched a commercial venture in 2020, it has remained open source and even more developer-friendly.
+[n8n](https://n8n.io/) (pronounced "node-eight-node") is a workflow automation tool that lets you create complex, automated workflows between various applications. Its source code is public under n8n's [Sustainable Use License](https://docs.n8n.io/sustainable-use-license/), a "fair-code" license that allows internal business use; n8n does not call itself open source, because the license limits commercial use.
 
 **G2 Rating:** 4.8/5 stars from 61 reviews
 
@@ -91,7 +97,7 @@ Businesses today are constantly chasing efficiency, adopting more digital-first 
 
 ### Pricing Model
 
-**n8n**: Offers both an open-source community edition and paid plans. Pricing is based on users, workflows, and executions rather than data usage. With the open-source version, there are no limits.
+**n8n**: Offers a self-hosted Community Edition and paid cloud plans. Cloud pricing is based on workflow executions: one execution is one full run of a workflow, however many steps it has ([n8n pricing](https://n8n.io/pricing/)). The self-hosted Community Edition has no execution limit; you pay for the server.
 
 **Clay**: Subscription-based with pricing tied to data enrichment credits and features. It's more focused on what data you're consuming rather than how complex your workflows are.
 
