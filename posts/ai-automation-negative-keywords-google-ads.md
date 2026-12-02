@@ -1,258 +1,170 @@
 ---
-title: "How to Use AI Automation for Google Ads Negative Keywords"
-description: "Learn how to use AI for Google Ads negative keyword management, automate search term analysis, and prevent wasted ad spend with intelligent automation."
-date: "2025-02-05"
+title: "Google Ads Negative Keywords with AI: A Real 80-Keyword Run, and the Mistakes to Catch"
+seoTitle: "Google Ads Negative Keywords with AI: A Real List (2026)"
+description: "How to build Google Ads negative keywords with AI: a real Keyword Planner run on 80 CRM keywords, the AI's mistakes, match types, levels and limits. Dec 2026."
+date: "2026-12-02"
 image: "https://raw.githubusercontent.com/toffu-ai/blog-posts/main/images/ai-automation-negative-keywords-google-ads-hero.avif"
 slug: "ai-automation-negative-keywords-google-ads"
-author: "Toffu Team"
+author: "Toffu Research"
 ---
 
-# How to Use AI Automation for Google Ads Negative Keywords
+*Google Ads rules and limits checked on 2 December 2026 in the Google Ads Help Center (links in each section). The keyword data is a real Google Keyword Planner pull from the same day, United States, English.*
 
-Managing Google Ads negative keywords manually feels like playing whack-a-mole with your budget - you're constantly discovering new irrelevant search terms that are draining your spend, but by the time you catch them, hundreds of dollars have already been wasted. Meanwhile, you're missing obvious patterns because analyzing thousands of search terms individually makes it impossible to identify systematic keyword problems.
+## The short answer
 
-Here's the negative keyword reality every Google Ads manager faces: **manual negative keyword management is reactive and expensive**, yet it's critical for campaign profitability. You're essentially letting Google spend your money on irrelevant clicks while hoping you'll catch the problems during your next search term review.
+AI is good at one part of negative keywords: reading a long list of searches and sorting them into "buyer", "not a buyer" and "not sure". It is bad at the part that costs money: choosing the match type and the level, and knowing which words your buyers also use. So the working setup is:
 
-But what if AI could automatically identify irrelevant search terms, add negative keywords at the optimal levels, and prevent wasted spend before it happens?
+1. **Before launch**, give the AI your Keyword Planner ideas and a one-line description of what you sell. It drafts the first negative list.
+2. **After launch**, give it the search terms report every week. It flags terms that spent and did not convert, and the words that repeat across them.
+3. **You approve** every negative, and you check each one against the match-type rules below. In our test, the AI's own list contained a negative that blocked buyers it had told us to protect.
 
-## Why Manual Negative Keyword Management Fails
+The rest of this post shows that run, line by line.
 
-The complexity of negative keyword optimization becomes overwhelming when you're managing campaigns with thousands of search terms. You're dealing with broad match keywords, phrase variations, and semantic relationships that manual analysis simply cannot process effectively.
+## The real run: 80 CRM keywords, classified
 
-Here's what happens when negative keyword management fails:
-
-### The Budget Drain Problem
-
-From Reddit PPC discussions, [u/thesupermikey](https://www.reddit.com/r/PPC/comments/14oq8z2/negative_keywords_strategy_for_broad_match/) shared their negative keyword challenges:
-
-> "I'm having trouble with negative keywords for broad match campaigns. I'm constantly adding negatives, but new irrelevant terms keep showing up. Should I be adding these at the campaign level or ad group level?"
-
-The core issue they identified:
-
-> "Google seems to find new ways to match my keywords to completely unrelated searches, and I can't keep up with adding negatives fast enough."
-
-### The Scaling Problem  
-
-According to [WordStream's negative keyword research](https://www.wordstream.com/negative-keywords), most advertisers struggle with negative keyword scope and organization:
-
-> "Without proper negative keyword lists, you could be wasting 76% of your ad spend on irrelevant clicks."
-
-The manual complexity becomes clear in their process recommendations:
-
-> "Review search terms weekly, analyze click-through and conversion data, identify patterns in irrelevant queries, and systematically build negative keyword lists at appropriate campaign levels."
-
-**The Pattern Recognition Challenge**
-
-The biggest issue isn't identifying individual irrelevant terms - it's recognizing patterns that indicate systematic problems:
-
-From Reddit discussions, [u/TTFV](https://www.reddit.com/r/PPC/comments/14oq8z2/negative_keywords_strategy_for_broad_match/) explained:
-
-> "I typically add negatives at the campaign level for generic terms that are never relevant (like 'free', 'cheap', 'DIY') and at the ad group level for terms that might be relevant for other products but not this specific one."
-
-But manual pattern analysis misses complex relationships:
-
-> "The challenge is that Google's broad match interpretation keeps evolving, so yesterday's negative keyword strategy might not work for tomorrow's search matching."
-
-## Common Negative Keyword Problems
-
-**The Level Confusion Problem**
-
-Most advertisers struggle with where to add negative keywords - campaign level, ad group level, or shared lists. Adding them at the wrong level either blocks too much traffic or fails to prevent irrelevant clicks.
-
-**The Variation Problem**
-
-[Google's Help documentation](https://web.archive.org/web/2024/https://support.google.com/google-ads/answer/2453972) explains match type complexity:
-
-> "Negative broad match keywords block your ad from showing if the search contains all your negative keyword terms, even if the terms are in a different order."
-
-But in practice, this creates confusion:
-
-> "If you add 'running shoes' as a negative broad match keyword, your ad won't show for 'shoes for running' or 'running shoe store', but it might still show for 'blue running sneakers'."
-
-**The Semantic Matching Challenge**
-
-Google's semantic matching means traditional negative keyword strategies often fail. [u/ben_paco](https://www.reddit.com/r/PPC/comments/14oq8z2/negative_keywords_strategy_for_broad_match/) described the problem:
-
-> "Google's broad match is now so 'smart' that it matches your keywords to searches that don't even contain your actual keywords. How do you create negative keywords for terms you never would have thought Google would match to?"
-
-**The Historical Analysis Problem**
-
-According to PPC Hero's negative keyword guide, systematic analysis requires:
-
-- Regular search term review across all campaigns
-- Performance analysis by match type and keyword
-- Cross-campaign negative keyword coordination  
-- Seasonal adjustment of negative keyword lists
-
-Manual implementation of this process is practically impossible at scale.
-
-## AI-Powered Negative Keyword Management
-
-AI automation transforms negative keyword management from reactive damage control into proactive spend protection. Instead of hoping you catch irrelevant terms during weekly reviews, AI analyzes search term patterns continuously and prevents wasted spend automatically.
-
-**How AI Revolutionizes Negative Keyword Strategy**
-
-Unlike manual analysis that examines search terms individually, AI processes performance data across all campaigns simultaneously:
-
-- **Pattern recognition**: Identifying systematic irrelevant search themes rather than individual terms
-- **Semantic analysis**: Understanding search intent beyond exact keyword matching
-- **Performance correlation**: Connecting search terms to conversion data for intelligent decisions
-- **Cross-campaign optimization**: Applying negative keyword insights across similar campaigns
-- **Predictive blocking**: Preventing likely irrelevant searches before they waste budget
-
-**Toffu's Intelligent Negative Keyword Automation**
-
-With [Toffu's scheduled task automation](https://toffu.ai/academy/scheduled-tasks) and [campaign optimization workflows](https://toffu.ai/academy/campaign-optimization), you can set up comprehensive negative keyword management:
-
-- **Automated search term analysis** with intelligent irrelevancy detection
-- **Smart negative keyword additions** at optimal campaign/ad group levels
-- **Performance impact tracking** in Google Sheets with detailed insights
-- **Email notifications** when significant negative keyword opportunities are identified
-- **Cross-campaign negative keyword coordination** that prevents wasted spend systematically
-
-**Setting Up AI-Powered Negative Keyword Management**
-
-Here's how to implement intelligent negative keyword automation using Toffu's capabilities:
-
-1. **Configure automated search term analysis**: Start a conversation with Toffu and say:
-```
-"Set up automated negative keyword management for my Google Ads campaigns. I want AI to analyze search terms weekly, identify irrelevant patterns, and automatically add negative keywords at the appropriate levels. Track the spend saved and performance improvements in Google Sheets."
-```
-
-2. **Define negative keyword parameters**: Provide specific criteria for automation:
-```
-"Focus on search terms with: zero conversions after 50+ clicks, CTR below 1%, clear intent mismatch (like 'free' or 'DIY' for premium products), and competitor brand terms. Add negatives at campaign level for universal blocks and ad group level for product-specific exclusions."
-```
-
-3. **Set up performance monitoring**: Configure tracking and reporting:
-```
-"Monitor the impact of negative keyword additions on: total irrelevant clicks blocked, budget savings per campaign, Quality Score improvements, and overall campaign efficiency. Send weekly reports showing negative keyword performance and recommendations."
-```
-
-## Automated Search Term Analysis
-
-The key to effective AI-powered negative keyword management is systematic analysis that identifies not just individual irrelevant terms, but the patterns and themes that indicate systematic problems.
-
-**Implementation Strategy Using Toffu's Features**
-
-Rather than manually reviewing search terms, implement [AI-powered workflow automation](https://toffu.ai/academy/workflows-101) strategically:
-
-**Week 1**: Set up baseline search term analysis using [scheduled tasks](https://toffu.ai/academy/scheduled-tasks) to understand current irrelevant traffic patterns.
-
-**Week 2**: Implement automated negative keyword additions based on performance thresholds and pattern recognition.
-
-**Week 3+**: Expand to predictive negative keyword management that prevents irrelevant clicks before they happen.
-
-**Conversation-Based Negative Keyword Optimization**
-
-Tell Toffu exactly what you want to achieve using [intelligent automation workflows](https://toffu.ai/academy/analytics):
+We asked [Toffu](https://toffu.ai/) to act as a PPC specialist for a made-up advertiser that sells a paid CRM subscription to small sales teams. This is the prompt, word for word:
 
 ```
-"I want to set up comprehensive negative keyword automation that prevents wasted ad spend. Create automated workflows that:
-
-1. Analyze search terms across all campaigns weekly for irrelevant patterns
-2. Automatically add negative keywords at optimal levels (campaign vs ad group)
-3. Track budget savings and performance improvements from negative keyword additions
-4. Identify semantic patterns in irrelevant searches to prevent similar waste
-5. Coordinate negative keywords across campaigns to prevent account-wide irrelevant traffic
-
-Focus on proactive spend protection rather than reactive term blocking."
+Use Google Keyword Planner (generate keyword ideas, United States, English)
+for the seed keywords 'crm software' and 'crm for small business'. Ask for up
+to 80 ideas with a minimum volume of 50. Then act as a PPC specialist building
+a pre-launch negative keyword list for an advertiser that sells a paid CRM
+subscription to small sales teams. Classify every idea as KEEP, NEGATIVE or
+CHECK. For each NEGATIVE give the negative keyword to add, its match type and
+where it belongs (account-level list, shared list, or campaign). [...]
+Do not change any Google Ads account. Read only.
 ```
 
-**Advanced Negative Keyword Intelligence**
+Toffu called Keyword Planner once and classified 80 keywords: **29 KEEP, 42 NEGATIVE, 9 CHECK**. The run took under a minute. Here is an excerpt of its table, with the real monthly US volumes:
 
-Unlike manual analysis that examines terms individually, AI identifies complex patterns:
+| Keyword | Monthly searches | Toffu's call | Negative it proposed |
+|---|---|---|---|
+| crm software | 201,000 | KEEP | |
+| crm system | 33,100 | KEEP | |
+| best crm for small business | 3,600 | KEEP | |
+| sales crm software | 1,900 | KEEP | |
+| crm database | 2,400 | CHECK | |
+| cheap crm | 480 | CHECK | |
+| affinity crm | 1,600 | CHECK | |
+| free crm | 4,400 | NEGATIVE | `free`, phrase, account-level list |
+| hubspot free crm | 2,400 | NEGATIVE | `free`, phrase, account-level list |
+| open source crm | 1,900 | NEGATIVE | `open source`, phrase, account-level list |
+| real estate crm | 4,400 | NEGATIVE | `real estate`, phrase, shared list |
+| recruitment crm | 2,400 | NEGATIVE | `recruitment`, phrase, shared list |
+| mortgage crm | 590 | NEGATIVE | `mortgage`, phrase, shared list |
+| jobber software | 1,300 | NEGATIVE | `jobber`, exact, shared list |
+| hubspot crm | 27,100 | NEGATIVE | `hubspot`, broad, shared list |
+| monday crm | 6,600 | NEGATIVE | `monday`, broad, shared list |
+| zoho crm pricing | 1,900 | NEGATIVE | `zoho`, broad, shared list |
+| ms dynamics | 12,100 | NEGATIVE | `dynamics`, phrase, shared list |
 
-- **Semantic clustering**: Grouping related irrelevant terms for comprehensive blocking
-- **Intent analysis**: Understanding why certain searches are irrelevant despite keyword relevance
-- **Competitive intelligence**: Identifying competitor traffic that's wasting your budget
-- **Seasonal pattern recognition**: Adjusting negative keyword strategy based on search trends
+The CHECK calls were sensible. "cheap crm" stayed open "because small teams shop on price". "affinity crm" stayed open because Affinity is a competitor but serves a different buyer. It also listed the naive negatives that would block buyers: `software` ("it would block almost all of the KEEP list"), `simple` ("simple crm" is a buyer) and broad `monday` (it would also block "crm demo monday").
 
-This connects to broader [campaign optimization](https://toffu.ai/academy/campaign-optimization) strategies where negative keyword management enables better overall performance.
+## Five things we corrected before using the list
 
-## Automated Negative Keyword Results
+This is the part no generator does for you. Each point is a real issue in the run above.
 
-**Real Performance Improvements**
+### 1. A one-word phrase negative is the same as broad
 
-Systematic negative keyword automation typically delivers:
+Toffu proposed `free` as a **phrase** negative, and in the same answer it warned that broad `free` would block "crm free trial". Both are true, and they contradict each other. A phrase negative blocks any search that contains its words in that order. With one word, that is every search containing "free", so "crm free trial" is blocked too. If free-trial searches are buyers for you, add `free crm` and `best free crm` as phrase negatives instead, or keep the trial searches as CHECK until you see the search terms.
 
-- **15-30% reduction** in irrelevant clicks and wasted spend
-- **10-20% improvement** in Quality Scores through relevance optimization
-- **90%+ time savings** on manual search term review and negative keyword management
-- **Better campaign focus** through systematic elimination of irrelevant traffic
+### 2. Keyword Planner volumes are grouped, not additive
 
-**Success Stories from Automated Management**
+Three different keywords show exactly 201,000 searches: "crm software", "customer relationship management software" and "crm programs". Keyword Planner reports close variants as one group, so the three numbers are the same searches counted three times. Never add volumes from an ideas list to estimate the size of what you block.
 
-[WordStream's research shows](https://www.wordstream.com/negative-keywords) that proper negative keyword management delivers significant benefits:
+### 3. Keyword Planner returns almost no junk intent
 
-> "Advertisers using comprehensive negative keyword lists typically see 10-20% improvements in CTR and 15-25% reductions in cost-per-conversion."
+Toffu said it plainly: Keyword Planner "returned no ideas" for jobs, logins or definitions, so it had no volumes for them. It then suggested standard terms (`jobs`, `salary`, `login`, `what is`, `tutorial`) and labelled them "not from this data". That is the right behaviour, and it shows the limit of a pre-launch list. The searches that waste money after launch, such as job seekers and existing users of another tool, come from the search terms report, not from Keyword Planner.
 
-The key difference is systematic application rather than random term blocking:
+### 4. Competitor negatives are a strategy decision
 
-> "The most successful negative keyword strategies focus on patterns and themes rather than individual search terms."
+Toffu put 16 competitor brands on one shared list. That is correct only if you will not bid on competitors. If a conquesting campaign is on the plan, attach the list to the non-brand campaigns only, which Toffu also said. Decide this before launch, not after the list is live.
 
-**Avoiding Common Negative Keyword Mistakes**
+### 5. A vertical negative removes a market
 
-**Mistake 1: Adding Negatives Too Broadly**
-Over-aggressive negative keywords can block relevant traffic. AI analyzes conversion data to avoid blocking profitable searches.
+`real estate`, `recruitment` and `mortgage` are good negatives for a generic sales CRM. They are wrong if a real-estate sales team is a buyer you want. Toffu noted that "crm for real estate sales team" would be blocked. Keep vertical negatives on a shared list you can detach in one click, not in the campaign.
 
-**Mistake 2: Inconsistent Campaign Application**
-Adding negatives to one campaign while ignoring similar issues in others wastes opportunities. AI coordinates negative keywords across all relevant campaigns.
+Smaller notes: the summary line said "78 ideas" while the table had 80 rows. Count the rows yourself before you report a number to a client.
 
-**Mistake 3: Ignoring Match Type Strategy**
-Using broad match negatives when phrase or exact match would be more appropriate. AI selects optimal match types based on search patterns.
+## How negative match types really work
 
-From Reddit discussions, [u/TTFV](https://www.reddit.com/r/PPC/comments/14oq8z2/negative_keywords_strategy_for_broad_match/) shared effective strategy:
+Most mistakes come from treating negative match types like positive ones. Google's [negative keywords help page](https://support.google.com/google-ads/answer/2453972?hl=en) is clear on two points:
 
-> "I create different negative keyword lists for different campaign types - one for brand campaigns (blocks competitor terms), one for generic campaigns (blocks non-commercial intent), and specific lists for each product category."
+- **Negatives do not match close variants.** "Negative keywords won't match to close variants or other expansions." If you exclude broad `flowers`, a search for "red flower" can still show your ad. Add singular, plural and synonyms yourself.
+- **Casing and misspellings are covered.** Google says negatives "automatically account for casing and misspellings".
 
-**Advanced Negative Keyword Strategies**
+Google's own example, negative keyword `running shoes`:
 
-Once basic automation is working effectively, expand to:
+| Search | Negative broad | Negative phrase | Negative exact |
+|---|---|---|---|
+| running shoes | blocked | blocked | blocked |
+| blue running shoes | blocked | blocked | shows |
+| shoes running | blocked | shows | shows |
+| running shoe | shows | shows | shows |
+| blue tennis shoes | shows | shows | shows |
 
-**Predictive Negative Keywords**: Use search trends and semantic analysis to prevent irrelevant traffic before it clicks.
+Read the last two rows twice. "running shoe" shows in all three columns, because the singular is a different word for a negative.
 
-**Cross-Account Intelligence**: Apply successful negative keyword patterns from similar accounts or industries.
+## Where each negative belongs
 
-**Integration with Audience Insights**: Coordinate negative keywords with [audience targeting](https://toffu.ai/academy/analytics) for comprehensive traffic refinement.
+| Level | Use it for | Limit (Google) |
+|---|---|---|
+| Ad group | Routing: stop one ad group from taking another's searches | Not listed separately |
+| Campaign | Terms wrong for this campaign only | 10,000 negatives per campaign |
+| Shared negative list | Themes you reuse: competitors, wrong verticals | 5,000 keywords per list; 20 lists per account |
+| Account-level list | Terms never right for any campaign: jobs, adult, "free" if you have no free plan | 1,000 per account |
 
-**Dynamic Negative Keyword Adjustment**: Automatically adjust negative keyword lists based on seasonal trends and market changes.
+Limits are from Google's [account limits page](https://support.google.com/google-ads/answer/6372658?hl=en) and [account-level negative keywords page](https://support.google.com/google-ads/answer/11396330?hl=en). The account-level list applies to the search and shopping inventory of Search, Performance Max, App, Shopping, Smart and Local campaigns. Display and Video campaigns consider at most 1,000 negatives.
 
-## Getting Started with AI Negative Keyword Management
+One audit trap: negatives live on three separate levels (ad group, campaign and shared lists, plus the account list). A script or an AI that reads one level and says "this campaign has almost no negatives" is wrong. Toffu's Google Ads negative-keyword tool reads ad group, campaign and shared lists by default, and it tells the model so when a hand-written query reads only one level.
 
-**Immediate Action Steps**
+## After launch: the weekly search terms review
 
-1. **Audit Current Negative Keywords**: Identify gaps in your existing negative keyword strategy and biggest sources of irrelevant traffic.
+The search terms report is the real source of negatives. Three facts change how you read it:
 
-2. **Start Automated Analysis**: Go to [Toffu](https://toffu.ai/) and begin with:
-```
-"I want to set up automated negative keyword management that prevents wasted ad spend and improves campaign efficiency. Set up weekly search term analysis with automatic negative keyword additions and performance tracking."
-```
+- **It hides some searches.** Google: "Some search terms that don't have enough query activity are omitted from the search terms report in order to keep with our standards on data privacy" ([search terms report](https://support.google.com/google-ads/answer/2472708?hl=en)). The cost of those searches is still in your totals. You cannot exclude what you cannot see, so look for the repeated words across the terms you can see.
+- **Repeated words beat single terms.** One search for "crm software jobs remote" costs little. The word "jobs" across 40 searches is a pattern. Ask the AI for the words that repeat across terms with spend and no conversions (an n-gram list), not only for the terms themselves.
+- **Check against converting terms before you add.** A negative that matches a converting search is the expensive mistake. Ask for a "too close to a converter" group, and read it yourself.
 
-3. **Define Success Metrics**: Establish clear goals like reducing irrelevant clicks by 25%, improving CTR by 15%, and saving 5+ hours weekly on manual search term review.
+## Performance Max and AI Max
 
-**Long-Term Strategy Using Toffu Features**
+- **Performance Max** accepts campaign-level negative keywords. Google [raised the limit](https://support.google.com/google-ads/answer/16127398?hl=en) from 100 to 10,000 per campaign. Google's [Performance Max guidance](https://support.google.com/google-ads/answer/16668865?hl=en) says to use them "only for essential brand safety needs or to block completely irrelevant terms", and to use **brand exclusions**, not negatives, to keep your own brand out.
+- **AI Max for Search** respects negatives. Google's [AI Max page](https://support.google.com/google-ads/answer/15910187?hl=en) says: "To block unwanted queries, use negative keywords (at the account, campaign, or ad group level), apply campaign level brand exclusions, or turn off Search term matching for specific ad groups." With looser matching, the weekly review matters more, not less.
 
-- **Month 1**: Implement [scheduled search term analysis](https://toffu.ai/academy/scheduled-tasks) with automated negative keyword additions
-- **Month 2**: Expand to [cross-campaign coordination](https://toffu.ai/academy/workflows-101) and advanced pattern recognition
-- **Month 3+**: Develop predictive negative keyword systems that prevent irrelevant traffic proactively
+## Negative keyword generators vs. an AI that reads your account
 
-The goal isn't just blocking more search terms - it's building systematic traffic refinement that improves campaign efficiency continuously.
+Free generators, such as [WordStream's Free Negative Keyword Tool](https://www.wordstream.com/negative-keywords), take a broad term and an industry and return a starting list. That is a fine first hour: `free`, `jobs`, `diy`, `course`. They cannot know your product, your converting searches or your plan for competitors, so every point in the "five things we corrected" section above is still yours to check.
 
-## The Future of Intelligent Negative Keyword Management
+An AI connected to the account starts from the searches you paid for. The value is speed on the sorting, not judgment on the edge cases. In our run, the sorting of 80 keywords was right on almost every line, and the single-word `free` mistake is what a person still has to catch.
 
-AI-powered negative keyword management represents a shift from reactive term blocking to proactive traffic optimization. Instead of hoping you catch irrelevant searches during manual reviews, you're implementing systems that continuously refine your traffic quality.
+## How Toffu does it
 
-Traditional negative keyword management treats each campaign separately and relies on manual term identification. Automated management treats your account as an integrated system where negative keyword insights compound across all campaigns.
+[Toffu](https://toffu.ai/) connects to Google Ads and reads Keyword Planner ideas, the search terms report and the negatives on every level. You ask in plain English, as in the prompt above. For the weekly review, set it up once as a [scheduled task](https://toffu.ai/academy/scheduled-tasks): "Every Monday, read last week's search terms for all search campaigns, list terms with cost and no conversions, the words that repeat across them, and the terms too close to a converting search. Propose negatives with match type and level."
 
-For businesses tired of wasting budget on irrelevant clicks, [Toffu's automated optimization workflows](https://toffu.ai/academy/campaign-optimization) demonstrate how conversational AI can transform negative keyword management from time-consuming busywork into systematic competitive advantage.
+Toffu proposes the negatives. By default, a change to the account comes to you as an approval card, so nothing goes live until you approve it. For the wider account check, see [Google Ads automation tools compared](https://toffu.ai/blog/google-ads-automation-platforms).
 
-The choice isn't whether to improve your negative keywords - it's whether you want to continue reactive manual blocking or implement automated systems that prevent wasted spend before it happens.
+## FAQ
 
-**Start protecting your budget with AI-powered negative keyword automation today**: [toffu.ai](https://toffu.ai/)
+### How do I automate negative keywords in Google Ads?
 
-Your campaigns are wasting money on irrelevant clicks right now. The question is whether you'll implement intelligent negative keyword automation before more budget is wasted, or continue hoping manual reviews will catch problems fast enough.
+Use a weekly review that reads the search terms report, flags terms with spend and no conversions, and proposes negatives for you to approve. You can do it with a Google Ads script, a third-party tool, or an AI agent connected to the account. Keep the final add manual or behind an approval step: an automatic negative that matches a converting search blocks sales.
 
----
+### Can AI add negative keywords automatically?
 
-*Ready to set up automated negative keyword management? Learn more about [Toffu's scheduled task automation](https://toffu.ai/academy/scheduled-tasks), [campaign optimization workflows](https://toffu.ai/academy/campaign-optimization), and [Google Sheets integration](https://toffu.ai/academy/integrations) that work together to optimize your traffic quality automatically.*
+It can, but it should not add them without review. In our real run, the AI proposed a one-word phrase negative (`free`) that would also block "crm free trial" searches, a case it had warned about itself. Let AI sort and draft. Approve each negative.
+
+### How many negative keywords can I add in Google Ads?
+
+10,000 per campaign, 5,000 per shared negative list, 20 shared lists per account, and 1,000 on the account-level list. Display and Video campaigns consider up to 1,000. Source: Google's [account limits page](https://support.google.com/google-ads/answer/6372658?hl=en).
+
+### Do negative keywords block plurals and misspellings?
+
+Misspellings and casing: yes, Google handles them. Plurals, singulars and synonyms: no. Negatives do not match close variants, so add "shoe" and "shoes" separately.
+
+### Should I add competitor names as negative keywords?
+
+Only if you will not bid on competitors. Put them on one shared list, and attach it to the campaigns that should never show for those names. If you run a conquesting campaign, leave the list off that campaign.
+
+### Do negative keywords work in Performance Max?
+
+Yes. Performance Max takes up to 10,000 campaign-level negative keywords, and the account-level list applies to it too. Google recommends brand exclusions, not negatives, for blocking brand searches.
