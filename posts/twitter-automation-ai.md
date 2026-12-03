@@ -1,195 +1,181 @@
 ---
-title: "How to Automate Twitter/X Marketing with AI Scheduling"
-description: "Automate Twitter/X marketing with AI scheduling and content creation. Stop spending hours on manual posting and build consistent engagement instead."
-date: "2025-01-24"
+title: "Twitter (X) Automation in 2026: What X Allows, What the API Costs, and a Real AI Run"
+seoTitle: "Twitter Automation in 2026: X Rules, API Costs, Tools"
+description: "Twitter automation in 2026: what X's rules allow and ban, what posting via the pay-per-use X API costs, which tools still post to X, and a real AI run."
+date: "2026-12-03"
 image: "https://cdn-uw2.toffu.ai/68594b73894454f695c17c39/images/b68aa005-d705-473b-be53-486cef2190e4.png"
 slug: "twitter-automation-ai"
-author: "Toffu Team"
+author: "Toffu Research"
 ---
 
-# How to Automate Twitter/X Marketing with AI Scheduling
+*X's rules and prices checked on 3 December 2026 in the X Help Center and the X developer docs (links in each section). Tool prices checked the same day on each vendor's pricing page.*
 
-Manual Twitter posting means constantly monitoring the platform, finding the right times to post, creating engaging content on the spot, and hoping to catch your audience when they're active. Most marketers spend 1-3 hours daily managing Twitter manually, switching between content creation, scheduling, and engagement monitoring.
+## The short answer
 
-**Twitter's real-time nature demands consistent posting, but manual management doesn't scale when you need to maintain engagement across multiple campaigns and audiences**. You need systematic content creation, optimal timing, and automated performance tracking.
+Twitter automation is allowed on X when it runs through the official X API and does not spam. You can schedule posts, auto-post from an RSS feed, and auto-reply to people who opted in. You cannot auto-like, auto-follow in bulk, auto-reply to posts found by keyword search, or script the X website. AI reply bots need written approval from X first.
 
-## Why Manual Twitter Marketing Doesn't Scale
+Posting through the API is no longer free. Since 6 February 2026 the X API is pay-per-use: $0.015 per post, and $0.20 per post that contains a link. Scheduler tools pay this for you, so you see it in their price, not on an X bill.
 
-Twitter's fast-paced environment creates unique challenges that make manual management particularly inefficient.
+For an agency, the practical setup is: write and schedule posts with a tool that uses the API, keep one human on replies, and do not buy anything that promises followers or "engagement automation".
 
-### The Time Management Problem
+## What X allows and what it bans
 
-Social media managers describe the overwhelming nature of manual Twitter management:
+This is X's own [automation rules page](https://help.x.com/en/rules-and-policies/x-automation) (updated April 2026), boiled down to the actions a marketer cares about.
 
-> "I've tried Buffer for scheduling across platforms, but it still required a ton of manual edits to fit each platform's quirks properly... turning long-form into catchy short posts can feel like juggling knives. It's easy to get overwhelmed by the sheer volume of content that needs repurposing." - [u/jello_house](https://www.reddit.com/r/content_marketing/comments/1k4s5jo/how_do_you_repurpose_longform_content_into_short/)
+| Automated action | Allowed? | X's condition |
+|---|---|---|
+| Scheduled posts | Yes | Through the API, not duplicative or spammy |
+| Posts from an RSS feed or other outside data | Yes | You must be authorized to publish that information |
+| The same or a very similar post on one account or several | No | "Duplicative or substantially similar posts" are banned |
+| Posts about trending topics | No | Automation may not post about or try to influence trends |
+| Replies and mentions | Only with opt-in | The person contacted you first, one reply per interaction, easy opt-out |
+| Replies to posts found by keyword search | No | Named as an example of what is not permitted |
+| AI-generated replies | Only with X's approval | "Requires prior written and explicit approval from X" |
+| Direct messages | Only with opt-in | The person messaged you first, easy opt-out |
+| Likes, hiding replies | No | "You may not like posts or hide replies in an automated manner" |
+| Reposts and quote posts | Yes, with care | Bulk or aggressive reposting breaks the X Rules |
+| Follow and unfollow | Not in bulk | Aggressive following is a violation; "get more followers" apps are banned |
+| Scripting the X website (browser bots, extensions) | No | "May result in the permanent suspension of your account" |
 
-They added about their automation struggles:
+Three rules from that page change how most "Twitter automation" guides read:
 
-> "Lately, I've added XBeast into the mix for Twitter scheduling, and it's helped automate a chunk of the process, especially with repetitive tasks on that platform... The key is definitely in balancing automation with manual adjustments, 'cause let's be real, AI can miss the mark sometimes."
+1. **Keyword auto-replies are out.** Many growth tools search for posts that mention a keyword and reply automatically. X calls this out by name: "sending automated replies to posts based on keyword searches alone is not permitted."
+2. **AI reply bots need a yes from X.** You may use AI to write context-aware replies, but only after X gives written approval through your point of contact or the developer portal. A tool that auto-replies with AI on your account without that approval puts the account at risk, not the tool.
+3. **Browser automation is the riskiest kind.** Tools that drive the X website instead of the API (Selenium scripts, Chrome extensions that "auto-engage") break the rule against non-API automation. X names permanent suspension as the possible result.
 
-### Multi-Account Management Challenges
+X also says that connecting an app through OAuth is not consent by itself. An app that posts through your account must say what it will do, get your express consent, and stop when you ask. This matters for agencies: get the client's written OK for what the tool will post on their account.
 
-Professional social media managers face additional complexity when handling multiple accounts:
+## What is an automated Twitter account?
 
-> "I am looking for a Social Media scheduling software that has ability for me to manage multiple locations of a brand and has killer reporting capabilities. I also need to be the approver when locations schedule their posts. They also all need their own logins- white label." - [Social Media Manager](https://www.reddit.com/r/SocialMediaManagers/comments/1hjos9t/seeking_the_best_social_media_scheduler_for/)
+An automated account is an account that "performs programmed actions through the X API", in X's words. X lets these accounts show an "Automated" label under the profile name, connected to the human account that runs them ([X Help Center](https://help.x.com/en/using-x/automated-account-labels)).
 
-The responses reveal the manual bottleneck:
+A brand account that schedules its posts is not a bot in this sense. A person still writes or approves the posts. The label is for accounts that post with no human in the loop, such as alert or data bots.
 
-> "I've tried Sprout Social and Buffer before; they're both solid for multi-location management and reporting... Don't forget to test each tool's trial to see which fits best with your workflow and needs." - [u/jello_house](https://www.reddit.com/r/SocialMediaManagers/comments/1hjos9t/seeking_the_best_social_media_scheduler_for/)
+Automated tweets are simply posts that software publishes for you: a scheduled post, an RSS item, a weather or price alert. They look like any other post. The "Automated" label is something the person who runs an account turns on for the whole account, not a mark on single posts.
 
-### Content Repurposing Complexity
+## What posting through the X API costs in 2026
 
-Content creators struggle with adapting content for Twitter's unique format:
+If you build your own automation (n8n, Zapier with your own app, a script), you pay X directly. From [X's pricing docs](https://docs.x.com/x-api/getting-started/pricing) and the [X Developers announcement](https://x.com/XDevelopers/status/2044919377544261979) of the April 2026 change:
 
-> "Hey marketers — I'm curious how you all handle content repurposing, especially when it comes to turning blog posts or long articles into short-form content for platforms like LinkedIn or Instagram... tons of effort goes into blog writing, but very little of it ends up on social in an engaging format." - [Content marketer](https://www.reddit.com/r/content_marketing/comments/1k4s5jo/how_do_you_repurpose_longform_content_into_short/)
+| API action | Price |
+|---|---|
+| Create a post | $0.015 |
+| Create a post that contains a URL | $0.20 |
+| Reply when someone summoned you (mentioned you) | $0.01 |
+| Likes, follows, quote posts | Removed from all self-serve tiers |
 
-One professional shared their workflow challenges:
+You buy credits in advance. The old free tier closed to new developers when pay-per-use launched in February 2026. Developers on X's forum report that each media upload is billed as a post creation too, which X's pricing page did not document as of late October ([thread](https://devcommunity.x.com/t/undocumented-postcreate-usage-for-media-uploads-please-clarify-pay-per-use-billing/274646)).
 
-> "I create social posts right after working on the blog. Depending on the client, I will aim for 2-3 posts (blog of 1.5-2k), split into one list/ steps, a quote, and one that is purely informative but provokes thought." - [u/Waiting_impatiently](https://www.reddit.com/r/content_marketing/comments/1k4s5jo/how_do_you_repurpose_longform_content_into_short/)
+The link price is the number to plan around. A worked example for an agency: 10 client accounts, 3 posts a day each, is about 900 posts a month.
 
-### Twitter-Specific Automation Challenges
+| Mix | Posts without link | Posts with link | Monthly API cost |
+|---|---|---|---|
+| No links | 900 × $0.015 | 0 | $13.50 |
+| Half with links | 450 × $0.015 | 450 × $0.20 | $96.75 |
+| All with links | 0 | 900 × $0.20 | $180.00 |
 
-According to [Circleboom's comprehensive analysis](https://circleboom.com/blog/how-to-auto-post-on-twitter/), manual Twitter management faces significant scalability issues:
+A link in every post costs 13 times more than no link. If you pay the API yourself, keep links for the posts that need them.
 
-> "Keeping up with manual social media posting is time-consuming and draining, especially for frequently updated blogs or websites... However, Twitter itself doesn't offer an auto-post feature, which makes automation tricky for those of us with busy schedules."
+## Which tools still post to X
 
-The engagement requirements create additional pressure:
+The X API price change pushed some tools away from X. Check before you buy.
 
-> "Regular posting is critical for maintaining a lively, engaging Twitter account. Followers expect fresh, relevant content, and when you meet that expectation consistently, your Twitter engagement rates naturally increase. Without regular updates, your content could get buried, and you may miss opportunities to connect with your audience."
+| Tool | What it does on X | Price (checked 3 Dec 2026) |
+|---|---|---|
+| [Buffer](https://buffer.com/pricing) | Schedules posts to X free and Premium profiles, plus 10+ other networks | Essentials $5 a month per channel, Team $10 a month per channel, billed yearly |
+| [Typefully](https://typefully.com/pricing) | Writes and schedules X posts and threads, plus LinkedIn and Threads; has an API and an MCP server | See pricing page |
+| [Hypefury](https://hypefury.com/features-pricing/) | Its pricing page now lists 6 publishing platforms (Instagram, Facebook, Threads, LinkedIn, TikTok, Bluesky) and no X. X appears only in its Sonar listening feature | Flexible $6 a month per platform, Creator $19, Pro $39 |
+| n8n or Zapier with your own X app | Posts through the X API on your own developer account | The tool's plan, plus X API credits at the prices above |
+| Toffu | Drafts posts from your own content and publishes to the X account you connect, through the X API | Toffu plan |
 
-Twitter posting requirements include:
-- **Real-time engagement** that responds to trending topics quickly
-- **Optimal timing coordination** when different audiences are active
-- **Thread creation and management** for complex topics
-- **Cross-platform content adaptation** that maintains Twitter's unique voice
+Hypefury is the surprise. It built its name as an X growth tool, and its own pricing page no longer counts X as a platform you can publish to.
 
-Manual research and posting can't consistently deliver these optimizations at scale.
+## A real run: one blog post into a week of X posts
 
-## AI-Powered Twitter/X Marketing Automation
+We gave Toffu one of our own public posts, [Zapier vs n8n](https://www.toffu.ai/blog/zapier-vs-n8n), and this prompt on 3 December 2026:
 
-AI automation transforms Twitter marketing from time-intensive manual posting into systematic content generation and engagement that maintains authenticity while scaling output.
-
-**Key Automation Capabilities:**
-
-- **Automated content creation and adaptation**: AI generates Twitter-specific content from longer-form sources
-- **Optimal timing intelligence**: Posts when your specific audience is most active
-- **Thread generation and management**: Creates engaging Twitter threads from complex topics
-- **Engagement tracking and optimization**: Monitors performance and adjusts strategy automatically
-
-**Toffu's Twitter/X Marketing Automation**
-
-With [Toffu's social media capabilities](https://toffu.ai/academy/social-media), you can automate comprehensive Twitter workflows:
-
-- Generate Twitter-optimized content from blog posts and longer content
-- Schedule posts and threads for optimal engagement timing using [scheduled tasks](https://toffu.ai/academy/scheduled-tasks)
-- Track performance across campaigns and adjust strategy automatically
-- Coordinate Twitter content with broader marketing campaigns
-
-**Setup Process**
-
-1. **Configure Twitter strategy**: Tell Toffu:
 ```
-"Automate my Twitter marketing with content adapted from my blog posts and industry insights. Create engaging tweets and threads, schedule for optimal timing, and track engagement performance across campaigns."
+Draft only. Do not publish, schedule or save anything. Read https://www.toffu.ai/blog/zapier-vs-n8n .
+Turn it into one week of X posts for an agency account: 5 single posts (max 280 characters each)
+and 1 thread of 4 posts. Put them in one table: day, time slot, post text, character count,
+has link (yes/no). Only one post in the week may carry a link. Then check the set against X's
+automation rules: no two posts substantially similar, no trending hashtags, no @mentions of people
+who did not opt in. Say which post you would change and why. Finally, give the X API cost of
+publishing this week through the pay-per-use API.
 ```
 
-2. **Define content parameters**: Specify your Twitter approach:
-```
-"Generate Twitter content about [topics/themes] targeting [audience type]. Maintain [brand voice/tone] appropriate for Twitter's fast-paced environment. Include trending hashtags and engagement-optimized formatting."
-```
+It read the page, counted characters with a script, and returned this table (unedited, apart from removing bold formatting):
 
-3. **Set posting and engagement schedule**: Configure automated publishing:
-```
-"Schedule Twitter posts [frequency] at optimal times for my audience segments. Create threads for complex topics, track engagement patterns, and generate weekly performance reports with optimization recommendations."
-```
+| Day | Slot | Post | Chars | Link |
+|---|---|---|---|---|
+| Mon | 9:00 | Zapier bills per action. n8n bills per workflow run. A 12-step flow is 12 tasks on one, 1 execution on the other. Know which meter you're on before you scale. | 158 | no |
+| Tue | 10:00 | Thread 1/4: Zapier or n8n for an agency? We checked both pricing pages on 30 Nov 2026. The answer depends on flow length, volume and who builds. Thread: | 140 | no |
+| Tue | 10:00 | Thread 2/4: Zapier: Professional is $19.99/mo billed yearly for 750 tasks. Triggers, filters and formatters are free. Monthly billing costs 50% more at every tier we checked. | 162 | no |
+| Tue | 10:00 | Thread 3/4: n8n: Starter is $20/mo billed yearly for 2,500 executions. Pro is $50/mo for 10,000. Long flows at high volume get several times cheaper than per-task billing. | 159 | no |
+| Tue | 10:00 | Thread 4/4: The catch for agencies: self-hosted n8n is free for internal use only. If clients log in and connect their own accounts, you need a paid commercial license. | 156 | no |
+| Wed | 13:00 | Short flows, non-technical builders, nothing to host? Zapier is usually the easier call. Many steps, high volume, code needed? n8n wins on cost. | 144 | no |
+| Thu | 9:00 | Agency tip: before you self-host n8n, ask one question. Will clients ever log in? If yes, the free license doesn't cover you. | 125 | no |
+| Fri | 15:00 | Both Zapier and n8n now work as MCP servers, so Claude or ChatGPT can call your workflows. On Zapier, those tool calls use tasks. Free until 5 Jan 2027. | 152 | no |
+| Sat | 11:00 | Full cost breakdown for one workflow on each tool, plus when Zapier is cheaper: https://www.toffu.ai/blog/zapier-vs-n8n | 119 (about 101 on X, which counts any URL as 23) | yes |
 
-## Implementation Strategy for Twitter Marketing Automation
+Its rules check, in its own words: no hashtags, no @mentions, "no two posts are copies", but two are close. "Thursday's tip repeats the point of thread post 4/4", which "is the pattern X flags as repetitive", so it proposed replacing Thursday with a question to the audience. Its cost line: 8 posts × $0.015 + 1 link post × $0.20 = **$0.32 for the week**.
 
-**Week 1**: Set up automated content generation and establish baseline posting schedule for different content types
+What we checked before using it:
 
-**Week 2**: Optimize posting times and content themes based on engagement patterns and audience response
+1. **Every number traces to the source post.** $19.99 for 750 tasks, $20 for 2,500 executions, $50 for 10,000, the 50% monthly premium, the n8n license line and the 5 January 2027 date are all in the Zapier vs n8n post.
+2. **One post contradicts the thread.** Monday says "a 12-step flow is 12 tasks". Thread post 2/4 says triggers and filters are free, and they are, so a 12-step Zap with a trigger is at most 11 tasks. We would rewrite Monday to "every action step is a task". An AI that reads the facts correctly can still compress them into a wrong sentence, so read every post before it goes out.
+3. **The time slots are guesses.** Toffu said so: "The post times are my suggestions, so move them to match the client's audience." Use the account's own analytics for times.
+4. **It caught its own repetition.** The Thursday flag is the check most schedulers do not make, and the one X's duplicate rule cares about.
 
-**Week 3+**: Scale content output with thread creation and cross-campaign coordination
+A first attempt failed, and the reason is useful. We asked Toffu to read the last 30 public posts of two brands on X. X shows logged-out visitors only the profile header, and Toffu's X connection is for the connected account itself. It returned no numbers and said why, instead of estimating. Competitor research on X needs paid X API reads or a third-party data provider.
 
-**Advanced Twitter Strategy**
+## How to automate a Twitter account, step by step
 
-AI enables sophisticated Twitter approaches manual posting can't match:
+1. **Decide what is automated and what is not.** Scheduled posts: yes. Replies: a person, unless people opted in and you follow X's reply rules. Likes and follows: never automated.
+2. **Pick a tool that uses the X API.** Ask the vendor directly. If the tool asks for your X password or runs in your browser, it is not using the API.
+3. **Get written consent for client accounts.** X requires the account owner's express consent for automated actions. One line in the client agreement covers it.
+4. **Write a week at a time from your own content.** A blog post, a webinar, a case study (one you may publish). Vary the angle in each post so no two are "substantially similar".
+5. **Ration links.** One link post in five keeps the account readable and, if you pay the API yourself, cuts the bill by most of the link cost.
+6. **Keep a person on replies.** Read mentions daily. That is where X allows the least automation and where the real conversations are.
+7. **Review monthly.** Which posts got replies, which got nothing. Change the topics, not the schedule.
 
-- **Trend integration**: Automatically incorporate trending topics into relevant content
-- **Engagement optimization**: Analyze which content formats and topics drive best results
-- **Audience timing analysis**: Post when different audience segments are most active
-- **Cross-platform coordination**: Align Twitter content with LinkedIn, blog posts, and other channels
+## How Toffu does it
 
-This connects to [social media automation workflows](https://toffu.ai/academy/social-media) where Twitter supports comprehensive brand building and thought leadership.
+Toffu is an AI marketing agent for agencies. For X it works on the account you connect:
 
-## Results from Automated Twitter Marketing
+- **Draft from your own material.** Give it a URL, a doc or a brief, and it writes posts and threads in your voice, like the run above.
+- **Publish through the X API.** When you ask it to post, it publishes to the connected account through X's official API (the `POST /2/tweets` endpoint), text and media. Posting does not go through the X website.
+- **Schedule.** Set a [scheduled task](https://toffu.ai/academy/scheduled-tasks) ("every Monday, draft next week's X posts from our latest blog post and send them to me") so the drafts arrive for review on a fixed day.
+- **Same chat for the rest of the work.** The same agent reads your analytics and ad accounts, so the X plan can follow what is working on other channels.
 
-Companies using AI-powered Twitter automation typically see:
+See [Toffu's X (Twitter) tool page](https://toffu.ai/tools/twitter_company) and the [social media guide](https://toffu.ai/academy/social-media).
 
-- **Significantly higher engagement rates** vs manual posting
-- **Major time savings** in content creation and posting management
-- **Consistent posting frequency** that builds audience and authority
-- **Better content performance** through data-driven timing and format optimization
+## FAQ
 
-**Time Investment Transformation**
+### Is Twitter automation allowed?
 
-Based on industry research, automated Twitter marketing reduces daily time investment from 1-3 hours to just minutes while improving engagement quality. According to [automation studies](https://blinklabs.ai/article/how-ai-tweet-schedulers-are-replacing-traditional-social-media-vas-in-2024):
+Yes, within X's automation rules. Scheduled posts, RSS posts, and replies to people who opted in are allowed through the X API. Automated likes, bulk follows, keyword-based auto-replies, duplicate posts and scripting the X website are not. AI reply bots need X's written approval.
 
-> "Businesses using AI-powered scheduling tools see up to 3x higher engagement rates compared to manual posting."
+### What is an automated Twitter account?
 
-The key benefits include consistent posting during optimal engagement windows and content optimization based on performance data rather than guesswork.
+An account that performs programmed actions through the X API, often called a bot. X lets these accounts show an "Automated" label linked to the person who runs them. A brand account that schedules posts written by people is not a bot in this sense.
 
-**Community Recognition of Smart Automation**
+### What are automated tweets?
 
-Content professionals are finding value in strategic automation:
+Posts that software publishes for you: scheduled posts, RSS items, alerts. They look like any other post. X's "Automated" label is set on a whole account by the person who runs it.
 
-> "Honestly, having AI come up with various versions based on voice and adding your own flair is extremely efficient and a huge headache balm" - [u/Get-Sum-Growth](https://www.reddit.com/r/content_marketing/comments/1k4s5jo/how_do_you_repurpose_longform_content_into_short/)
+### How do I automate my Twitter account?
 
-But they emphasize maintaining quality and authenticity:
+Connect the account to a scheduler or agent that uses the official X API, write a week of varied posts, and schedule them. Keep replies with a person. Do not use tools that ask for your password or run in your browser.
 
-> "To effectively transform these longer pieces into engaging short-form content, I focus on identifying key takeaways or insights from the original material. This not only helps in crafting concise messages but also ensures that the essence of the content remains intact." - [u/WebMRH](https://www.reddit.com/r/content_marketing/comments/1k4s5jo/how_do_you_repurpose_longform_content_into_short/)
+### Can I auto-reply to tweets with AI?
 
-**Avoiding Common Twitter Automation Mistakes**
+Only with X's prior written approval for an AI reply bot, and only to people who opted in (they mentioned you or replied to your post first). Auto-replying to posts found by keyword search is not permitted.
 
-**Mistake 1: Over-automation without engagement**
-Balance automated posting with real-time interactions and responses to maintain authenticity.
+### How much does it cost to post with the X API?
 
-**Mistake 2: Ignoring Twitter's unique format requirements**
-AI should adapt content specifically for Twitter's character limits, hashtag usage, and thread formats.
+$0.015 per post and $0.20 per post with a link, on X's pay-per-use pricing (checked 3 December 2026). A reply to someone who mentioned you is $0.01. Likes, follows and quote posts are no longer available on self-serve API tiers.
 
-**Mistake 3: Poor timing optimization**
-*Learn more about [Toffu's social media tools](https://toffu.ai/use-cases/social-media-strategy), [automated scheduling capabilities](https://toffu.ai/academy/scheduled-tasks), and [social media workflow automation](https://toffu.ai/academy/social-media) that power systematic Twitter marketing.*
-*Part of our social media automation series:*
-- *[LinkedIn Content Automation](https://toffu.ai/blog/linkedin-content-automation)*
-- *[AI Social Listening Automation](https://toffu.ai/blog/how-to-use-ai-automation-for-social-listening)*
-- **Cross-platform coordination**: Twitter content that supports broader marketing campaigns
+### Can I automate likes or follows on X?
 
-## Getting Started with Twitter Marketing Automation
-
-**Immediate Steps**
-
-1. **Assess current Twitter strategy**: Identify gaps in posting frequency, engagement timing, and content optimization
-2. **Start automation**: Go to [Toffu](https://toffu.ai/) and set up:
-```
-"Automate my Twitter marketing with AI-generated content, optimal scheduling, and performance tracking. Create engaging tweets and threads from my existing content while maintaining brand voice and engagement quality."
-```
-3. **Define success metrics**: Establish goals for posting frequency, engagement rates, follower growth, and time savings
-
-**Implementation Timeline**
-
-- **Month 1**: Automated content generation with optimized posting schedule and engagement tracking
-- **Month 2**: Advanced thread creation and trend integration based on performance insights
-- **Month 3+**: Cross-platform Twitter coordination and strategic audience building
-
-## Conclusion
-
-Manual Twitter marketing doesn't scale for businesses that want consistent engagement and strategic audience building. As one content manager noted: "It's easy to get overwhelmed by the sheer volume of content that needs repurposing."
-
-AI automation enables systematic Twitter marketing that maintains authenticity while dramatically improving efficiency and engagement. [Toffu's social media automation](https://toffu.ai/use-cases/social-media-strategy) transforms Twitter management from time-intensive manual work into strategic audience building.
-
-**Start automated Twitter marketing today**: [toffu.ai](https://toffu.ai/)
-
-Your Twitter audience expects consistent, engaging content that responds to trends and maintains conversation. Automation enables the frequency and quality needed for Twitter success without the manual time investment that overwhelms most marketers.
-
----
-
-*Learn more about [Toffu's social media tools](https://toffu.ai/use-cases/social-media-strategy), [automated scheduling capabilities](https://toffu.ai/academy/scheduled-tasks), and [social media workflow automation](https://toffu.ai/academy/social-media) that power systematic Twitter marketing.*
+No. X bans automated likes outright and bans bulk or aggressive following. Since April 2026 the self-serve X API no longer offers likes or follows at all.
