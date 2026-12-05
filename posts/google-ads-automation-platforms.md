@@ -16,7 +16,7 @@ Google Ads automation is not one product. It is five layers, and most of them ar
 2. **Automated rules and Google Ads Scripts.** Free, inside every account. Rules for simple if-then changes; scripts (JavaScript) for anything a rule can't express.
 3. **The Google Ads API.** The interface every third-party tool uses to read reports and change campaigns.
 4. **Third-party rule engines and audit tools** (Optmyzr, Opteo, Birch, TrueClicks, Adalysis). Paid, priced by ad spend.
-5. **AI agents** that read the account, explain what changed and propose edits for you to approve (Toffu, groas, Adspirer and others).
+5. **AI agents** that read the account, explain what changed and propose edits for you to approve (Toffu, GoMarble, groas, Adspirer and others).
 
 Buy a paid layer only for a job the free layers can't do. The table below shows which job each tool does.
 
@@ -32,6 +32,7 @@ Buy a paid layer only for a job the free layers can't do. The table below shows 
 | [TrueClicks](https://www.trueclicks.com/pricing) | Continuous account audits and alerts | Free up to $50K monthly spend; $249/mo at $100K | Agencies checking many accounts for errors |
 | [Adalysis](https://adalysis.com/pricing) | Ad testing with statistical significance, account checks | From $149/mo | Accounts where ad copy tests matter |
 | [Skai](https://skai.io/pricing) | Enterprise cross-channel bidding and reporting | From $114K/year | Large retail and enterprise budgets |
+| [GoMarble](https://www.gomarble.ai/pricing) | AI agents that monitor campaigns, explain performance changes and prepare changes (pause ads, adjust budgets, optimise keywords) for approval | $139/mo read-only (Copilot, up to $50K spend); $399/mo with approved changes (Operator, up to $500K). Checked 5 Dec 2026 | Paid-media teams that run Google with Meta, TikTok and Shopify data |
 | [Toffu](https://toffu.ai/mcp/google-ads) | AI agent: reports, audits, diagnoses and campaign edits in plain language, with approvals and schedules | 500 free credits, no card; plans from $100/mo | Agencies running several ad platforms and clients |
 
 SpyFu often shows up on these lists. It is a competitor research tool (from $59/mo), not automation. For free competitor ad research, use the [Google Ads Transparency Center](https://toffu.ai/blog/google-ads-transparency-research).
