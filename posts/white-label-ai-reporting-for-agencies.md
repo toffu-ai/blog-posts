@@ -82,9 +82,10 @@ Most agencies shortlist four or five tools. This table compares them on what thi
 | DashThis | Removes DashThis branding; custom domain and custom email | Preset AI Insights (summary, opportunities, wins, issues); chat is a paid add-on |
 | Whatagraph | White-label reports on the Max plan; custom report domain is an add-on on Prime | IQ Agents |
 | Looker Studio (Data Studio) | No white labeling | None built in |
+| GoMarble | White label reports on the Operator plan and above | Agents monitor campaigns and explain changes; chat with data; scheduled reports |
 | Toffu | Your domain on report links, password on every report | Builds the report from a chat request; report chatbot answers client questions |
 
-Sources: [AgencyAnalytics plans](https://agencyanalytics.com/pricing) and [AI reporting tools](https://agencyanalytics.com/features/ai-reporting-tools), [DashThis plans](https://dashthis.com/pricing/), [Whatagraph plans](https://whatagraph.com/pricing), [Google's Data Studio page](https://cloud.google.com/looker-studio), [Toffu for agencies](https://toffu.ai/agencies).
+Sources: [AgencyAnalytics plans](https://agencyanalytics.com/pricing) and [AI reporting tools](https://agencyanalytics.com/features/ai-reporting-tools), [DashThis plans](https://dashthis.com/pricing/), [Whatagraph plans](https://whatagraph.com/pricing), [Google's Data Studio page](https://cloud.google.com/looker-studio), [GoMarble plans](https://www.gomarble.ai/pricing) (checked 5 December 2026), [Toffu for agencies](https://toffu.ai/agencies).
 
 ### How to Read the Table
 
@@ -95,6 +96,8 @@ Sources: [AgencyAnalytics plans](https://agencyanalytics.com/pricing) and [AI re
 **Whatagraph** aims at agencies with large, complex reporting needs. A custom report domain needs the top plan plus an add-on.
 
 **Looker Studio** connects natively to Google products. You pay in setup time, and your clients see Google's name on every report.
+
+**GoMarble** is an AI agent product for paid-media teams, not a dashboard builder. Its agents monitor Meta, Google, TikTok and Microsoft Ads accounts each day and report what changed. White label reports start on the Operator plan ($399 a month); the entry plan ($139 a month) is read-only and has none.
 
 **Toffu** is not only a reporting tool. The same agent also checks accounts, fixes campaign issues and does campaign work in Google Ads, Meta, DV360 and other platforms. If you only need reports, a dedicated tool may be enough. If your team also spends hours answering client questions and acting on the numbers, an agent covers that work too.
 
