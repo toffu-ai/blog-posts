@@ -1,308 +1,166 @@
 ---
-title: "Top 10 Subreddits That Allow Self-Promotion in 2025"
-description: "Ten subreddits where self-promotion is welcome, with current member counts and real examples of posts that worked without getting the poster banned."
-date: "2025-01-23"
+title: "Subreddits That Allow Self-Promotion in 2026: 31 Checked Against Their Live Rules"
+seoTitle: "Subreddits That Allow Self-Promotion (2026): 31 Live Rules Checked"
+description: "Which subreddits allow self-promotion in 2026, from each community's live rules: where you can post, the karma gates, the AI bans, and two big promo subs Reddit has banned."
+date: "2026-12-05"
 image: "https://cdn-uw2.toffu.ai/68594b73894454f695c17c39/images/reddit-self-promotion-subreddits-2025.png"
 slug: "top-10-subreddits-self-promotion-2025"
-author: "Toffu Team"
+author: "Toffu Research"
 ---
 
-# Top 10 Subreddits That Allow Self-Promotion in 2025
+*Member counts, rules and sidebars pulled from the Reddit API on 5 December 2026 for 33 subreddits. Rules are quoted from each community's rules page. Mods change rules without notice, so open the rules page before you post.*
+
+## The short answer
+
+Subreddits that allow self-promotion in December 2026: **r/SideProject** (928,827 members, no rules on its rules page), **r/EntrepreneurRideAlong**, **r/coolgithubprojects** (GitHub projects only), **r/IMadeThis**, **r/alphaandbetausers** (products ready to test) and **r/roastmystartup**. **r/indiehackers** allows one promo post with the Self Promotion flair. **r/startups**, **r/Entrepreneur**, **r/smallbusiness** and **r/webdev** allow it only in a weekly or monthly thread.
+
+Two changes most lists miss:
 
-![Top 10 Subreddits for Self-Promotion in 2025](https://cdn-uw2.toffu.ai/68594b73894454f695c17c39/images/reddit-self-promotion-subreddits-2025.png)
+- **r/selfpromotion and r/shamelessplug are gone.** The Reddit API returns `404, reason: banned` for both. Many 2026 lists still recommend r/selfpromotion. An earlier version of this post did too.
+- **r/somethingimade does not take software.** Its rules ban "apps and websites", "digital items" and business accounts. It is for handmade work only. Our earlier version recommended it for SaaS. That was wrong.
 
-*A comprehensive guide for marketers, entrepreneurs, and creators looking to promote their projects on Reddit without getting banned.*
+If you sell a marketing tool, it is harder still. r/SaaS bans any promotion of tools that "generate, suggest, schedule, automate, or coordinate promotional posts", and r/marketing gives a permanent ban for any self-promotion.
 
-Reddit's anti-marketing culture can be intimidating, but there are specific subreddits where self-promotion is not only allowed but encouraged. Based on extensive research and community feedback, here are the top 10 subreddits where you can share your projects, products, and services.
+## Where you can post your project in the main feed
+
+| Subreddit | Members (5 Dec 2026) | What the rules say |
+|---|---|---|
+| [r/SideProject](https://www.reddit.com/r/SideProject/about/rules/) | 928,827 | No rules on the rules page. The sidebar asks for the title format "[Project name] - [Short description]". |
+| [r/EntrepreneurRideAlong](https://www.reddit.com/r/EntrepreneurRideAlong/about/rules/) | 746,442 | Three rules, none about promotion. Posts are founder stories ("Ride Along Story" flair). |
+| [r/coolgithubprojects](https://www.reddit.com/r/coolgithubprojects/) | 144,833 | "The projects you post all have to be hosted on Github". Repost only with new features and 6+ months after the first post. |
+| [r/IMadeThis](https://www.reddit.com/r/IMadeThis/) | 62,015 | No rules listed. The sidebar invites anything you made, from welding to open source and games. |
+| [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers/) | 55,029 | The product must be ready to test. Tag the title, e.g. "[Android, Alpha]". Pages that only collect emails are removed. |
+| [r/Startups_Promotion](https://www.reddit.com/r/Startups_Promotion/about/rules/) | 43,707 | "Share a startup only ONCE", with text on what it is, who it is for and why anyone should care. |
+| [r/roastmystartup](https://www.reddit.com/r/roastmystartup/about/rules/) | 37,648 | No Product Hunt or Vercel links, no free subdomains. AI-written posts are removed. |
+| [r/TestMyApp](https://www.reddit.com/r/TestMyApp/about/rules/) | 35,172 | One rule: "Don't spam". Its 3 top posts of 2026 are IPTV ads, so expect a low-quality audience. |
+| [r/promoteMyApp](https://www.reddit.com/r/promoteMyApp/) | 22,095 | No rules listed. |
+| [r/betatests](https://www.reddit.com/r/betatests/about/rules/) | 20,414 | Account at least 24 hours old with 2 karma. |
 
-For broader social media engagement strategies, check out our guide on [AI Automation for Social Listening](https://toffu.ai/blog/how-to-use-ai-automation-for-social-listening) to monitor conversations across platforms.
+## Where you can promote, with conditions
 
-## The Golden Rules Before You Start
+| Subreddit | Members | The condition, in the rules' words |
+|---|---|---|
+| [r/SaaS](https://www.reddit.com/r/SaaS/about/rules/) | 857,822 | "Max 1 mention or 3 links can be shared every 60 days", with your affiliation disclosed. No promotion at all for advertising, outreach, lead-detection or ad/content-generation tools. AI-generated text is banned. |
+| [r/AI_Agents](https://www.reddit.com/r/AI_Agents/about/rules/) | 497,271 | Links go in the comments, projects in the weekly project display thread. "A good ratio is one out of ten posts/comments." |
+| [r/microsaas](https://www.reddit.com/r/microsaas/about/rules/) | 227,453 | "You must include the backstory, tech stack, revenue (if comfortable), or a specific lesson learned." |
+| [r/indiehackers](https://www.reddit.com/r/indiehackers/about/rules/) | 204,291 | "Users can self promote their product 1 time using the Self Promotion flair." MRR claims need proof. |
+| [r/nocode](https://www.reddit.com/r/nocode/about/rules/) | 145,602 | Disclose your connection to the tool. Company accounts use a flair that names the company. The post must be "first and foremost a value-add post". |
+| [r/buildinpublic](https://www.reddit.com/r/buildinpublic/about/rules/) | 135,582 | No self-promotion "without context": share progress and lessons. Say if a tool you share is paid or an affiliate link. |
+| [r/sideprojects](https://www.reddit.com/r/sideprojects/about/rules/) | 72,680 | Explain the problem and the tech. No "funnelling" posts that push people to DM you. Use the showcase or "vibecoded showcase" flair. |
+| [r/ProductHunters](https://www.reddit.com/r/ProductHunters/about/rules/) | 64,573 | Only links to Product Hunt. |
+| [r/advertiseyourvideos](https://www.reddit.com/r/advertiseyourvideos/about/rules/) | 60,490 | "Multiple a day is fine". No merch, no sub4sub. |
+| [r/YoutubeSelfPromotion](https://www.reddit.com/r/YoutubeSelfPromotion/about/rules/) | 29,408 | 20 karma and a 7-day-old account. No emojis, no paid services. |
 
-### 1. Value First, Promotion Second
-- Always provide genuine value to the community
-- Engage with other posts before sharing your own
-- Follow the 90/10 rule: 90% helpful content, 10% self-promotion
+## Where promotion is limited to one thread
 
-### 2. Read the Rules Carefully
-- Each subreddit has specific guidelines
-- Some require participation history before posting
-- Many have designated promotion threads or days
+| Subreddit | Members | Where promotion goes |
+|---|---|---|
+| [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur/about/rules/) | 5,318,449 | "Free offers and promotions belong only in the designated weekly threads." Comment on others' posts before you post. AI-generated posts can get you banned. |
+| [r/webdev](https://www.reddit.com/r/webdev/about/rules/) | 3,337,162 | Projects only on Showoff Saturday, with the right flair. "We do not allow any commercial promotion." |
+| [r/smallbusiness](https://www.reddit.com/r/smallbusiness/about/rules/) | 2,576,487 | Only in the weekly Promote-your-business thread. "As of June 2026 product mentions will be removed" when they look promotional. |
+| [r/startups](https://www.reddit.com/r/startups/about/rules/) | 2,158,988 | Only in the Monthly Share Your Startup thread. Posts need 250+ characters. Its 3 top posts of 2026 all carry the "I will not promote" flair. |
+| [r/growmybusiness](https://www.reddit.com/r/growmybusiness/about/rules/) | 161,270 | Advice content in the monthly thread. No selling, no blog posts. |
 
-### 3. Quality Over Quantity
-- Focus on 2-3 relevant subreddits rather than spamming everywhere
-- Create high-quality, detailed posts
-- Include demos, screenshots, or videos when possible
+## Where promotion gets you removed or banned
 
-## Top 10 Self-Promotion Friendly Subreddits
+| Subreddit | Members | Rule |
+|---|---|---|
+| [r/InternetIsBeautiful](https://www.reddit.com/r/InternetIsBeautiful/about/rules/) | 16,655,605 | No stores, paid services, business tools or sites driven by AI. 90% of your recent activity must have nothing to do with your site. |
+| [r/somethingimade](https://www.reddit.com/r/somethingimade/about/rules/) | 3,128,527 | Handmade work only. "Apps and websites" and business accounts are not allowed. |
+| [r/marketing](https://www.reddit.com/r/marketing/about/rules/) | 1,986,965 | "Zero tolerance policy to Advertising, Self-Promotion, & Spam" (permanent ban). Posting needs a 30-day-old account with 300+ karma. |
+| [r/Startup_Ideas](https://www.reddit.com/r/Startup_Ideas/) | 357,186 | Sidebar: "not the place to promote your company or product." |
+| [r/juststart](https://www.reddit.com/r/juststart/about/rules/) | 182,463 | "No promoting your product or service." 10 comment karma to post. |
+| [r/AppIdeas](https://www.reddit.com/r/AppIdeas/about/rules/) | 109,212 | Not for finished projects. Accounts must be a month old with 50+ karma. |
+| r/selfpromotion, r/shamelessplug | n/a | Banned by Reddit. The API returns `404, reason: banned`. |
 
-### 1. [r/SideProject](https://www.reddit.com/r/SideProject/) (453K Members)
-**🟢 Self-promotion: Encouraged**
+## Five patterns in the 31 rule sets
 
-The gold standard for project sharing. This community is extremely supportive and specifically designed for entrepreneurs showcasing side projects.
+1. **AI-written posts are banned by name in 7 of 31.** r/Entrepreneur, r/SaaS, r/marketing, r/webdev, r/roastmystartup, r/AppIdeas and r/somethingimade. r/SaaS adds "even if you 'made all the effort' to copy-paste it yourself". Use AI to find threads and check rules. Write the post yourself.
+2. **Karma gates are often not published.** Only 5 of the 31 rule sets state a number (from r/betatests at 2 karma to r/marketing at 300 karma and 30 days). Most large subs filter new accounts with AutoModerator and do not say the threshold. Comment for two weeks before your first post.
+3. **The big subs moved promotion into threads.** r/Entrepreneur, r/startups, r/smallbusiness and r/webdev together have 13.4 million members. In all four, a promotional post in the main feed is removed.
+4. **Fully open subs attract spam.** r/TestMyApp's 3 top posts of the year are IPTV ads. r/SideProject is the exception: its top post of 2026 (a desktop wallpaper that adapts to your icons) has 11,164 upvotes.
+5. **Titles that work say what you made.** Of the 3 top posts of 2026 in each of r/SideProject, r/buildinpublic and r/IMadeThis, 6 of 9 start with "I made" or "I built". They describe the thing, not the company.
 
-**Best for:** SaaS tools, web apps, mobile apps, coding projects
-**Post format:** "I built..." followed by technical details
+## What Reddit itself says
 
-**Top Performing Content Analysis:**
-- **[Looking for a co-founder](https://reddit.com/r/SideProject/comments/1i7mjmc/looking_for_a_cofounder/)** (3.5K upvotes, 109 comments)
-- **[Presidential tracking website](https://reddit.com/r/SideProject/comments/1i5oc9o/i_created_a_website_to_track_everything_the/)** (3.2K upvotes, 189 comments)  
-- **["Tinder for my wife" humor project](https://reddit.com/r/SideProject/comments/1m7nvx5/i_made_tinder_but_its_only_pictures_of_my_wife/)** (3K upvotes, 154 comments)
+Reddit's sitewide [spam policy](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam) counts "using tools (e.g., bots, generative AI tools) that may break Reddit or facilitate the proliferation of spam" as spam. Its advice for founders is direct: "If your contributions to Reddit consist primarily of links to a business that you run, own, or otherwise benefit from, please be thoughtful about the frequency of posting, or consider advertising opportunities." Community moderators decide what counts as spam in their community.
 
-**Key Success Factors:**
-- Personal story-driven titles work best
-- Include demo videos or GIFs
-- Share technical challenges and solutions
-- Respond actively to all comments
+## If you sell a marketing tool or run an agency
 
-### 2. [r/somethingimade](https://www.reddit.com/r/somethingimade/) (3M Members)
-**🟢 Self-promotion: Encouraged**
+The rules are stricter for you than for an indie app:
 
-Largest creator community with massive reach potential. Physical and digital creations both perform well.
+- **r/SaaS** bans "promotion, recommendation, launch announcements, feedback requests, recruiting, or user acquisition" for tools that automate promotional posts or campaigns, generate ads or content, or detect leads.
+- **r/marketing** bans all self-promotion permanently and has the highest published karma gate.
+- **r/smallbusiness**, where your buyers ask questions, removes promotional product mentions since June 2026.
 
-**Best for:** Physical products, digital art, crafts, software, creative projects
-**Post format:** Focus on the creation process and personal pride
+What still works: one Self Promotion post in r/indiehackers, the monthly thread in r/startups, disclosed posts in r/nocode, and the weekly project thread in r/AI_Agents. The bigger channel is answering questions. A useful answer with no link, from an account that says who it works for, is allowed almost everywhere. For reach you pay for, Reddit points to its [self-serve ads](https://www.business.reddit.com/).
 
-**Top Performing Content Analysis:**
-- **[Windows 95 Microsoft Paint mirror](https://reddit.com/r/somethingimade/comments/1l8wdow/really_happy_with_how_my_windows_95_microsoft/)** (61K upvotes, 501 comments)
-- **[Micro museum for mini rock collection](https://reddit.com/r/somethingimade/comments/1kkf31a/a_micro_museum_for_my_mini_rock_collection/)** (60K upvotes, 1.5K comments)
-- **[Custom LED lamp creation](https://reddit.com/r/somethingimade/comments/1jfr9k4/i_made_a_really_cool_lamp_and_im_really_proud_of/)** (57K upvotes, 672 comments)
-- **[Painted white headphones](https://reddit.com/r/somethingimade/comments/1h3r5nf/painted_my_white_headphones/)** (55K upvotes, 671 comments)
-- **[Bleached clothing designs](https://reddit.com/r/somethingimade/comments/1hwnfur/bleached_clothing_ive_made/)** (48K upvotes, 579 comments)
+## A real run: finding threads you are allowed to answer
 
-**Key Success Factors:**
-- Show before/after or progress photos
-- Emphasize the handmade/personal aspect
-- Include creation process details
-- Nostalgia and miniature items trend well
+We asked Toffu, our AI marketing agent, to find threads from the last month where people ask how to promote a SaaS on Reddit without getting banned, and to draft non-promotional answers. Toffu was told not to post anything.
 
-### 3. [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers/) (22K Members)
-**🟢 Self-promotion: Encouraged**
+Toffu searched Google for recent Reddit threads and returned 8. We then checked each one against the Reddit API:
 
-Perfect for getting early feedback on products. Community specifically seeks new products to test.
+| Subreddit | Thread | Posted | Comments (API) | Toffu said |
+|---|---|---|---|---|
+| r/SaaS | [I scaled spaceplanner.co to 300k MAU, ask me anything](https://www.reddit.com/r/SaaS/comments/1y8n5nj/) | 29 Nov 2026 | 142 | 140+ |
+| r/AppBusiness | [My first App Store app made $4,630 gross in its first month](https://www.reddit.com/r/AppBusiness/comments/1y854vf/) | 29 Nov 2026 | 83 | 80+ |
+| r/SaaS | [How do you promote a SaaS for free?](https://www.reddit.com/r/SaaS/comments/1y8gc4c/) | 29 Nov 2026 | 59 | 50+ |
+| r/appmarketing | [My app is launching next week. Where do I start?](https://www.reddit.com/r/appmarketing/comments/1xvlp2z/) | 13 Nov 2026 | 52 | 50+ |
+| r/iosapps | [Is promoting in Reddit a dead-end?](https://www.reddit.com/r/iosapps/comments/1xrul8q/) | 9 Nov 2026 | 40 | 40+ |
+| r/vibecoding | [Anyone have success getting users from Reddit?](https://www.reddit.com/r/vibecoding/comments/1yc1g7s/) | 3 Dec 2026 | 31 | 30+ |
+| r/vibecoding | [49 subreddits that should allow you to promote](https://www.reddit.com/r/vibecoding/comments/1y15gx1/) | 20 Nov 2026 | 15 | 10+ |
+| r/SaaS | [Someone asked me why Reddit is too rude](https://www.reddit.com/r/SaaS/comments/1yctfmf/) | 4 Dec 2026 | 6 | 6 |
 
-**Best for:** SaaS products, mobile apps, web services in beta
-**Post format:** "Looking for beta testers for..."
+All 8 threads were real, inside the window and on topic. The comment counts were close. One gap: Toffu gave every date as "last 30 days", because it read Google's results and not the threads. It said so itself, above the table.
 
-**Top Performing Content Analysis:**
-- **[AI photo-to-video tool (KissGen)](https://reddit.com/r/alphaandbetausers/comments/1ia8zir/i_created_an_ai_tool_that_turns_your_photos_into/)** (36 upvotes, 64 comments)
+It picked the 6-comment r/SaaS thread as the best one to answer ("a good answer would stand out") and drafted this reply:
 
-**Key Success Factors:**
-- Use proper tagging [Android, Alpha] or [iOS, Beta]
-- Clearly explain what feedback you're seeking
-- Offer early access or free accounts
-- Be responsive to bug reports and suggestions
+```
+Reddit gets rude when a post looks like a pitch, so lead with the problem and
+leave the product out. Spend a couple of weeks answering questions in the subs
+where your buyers complain, only link something when someone asks, and say who
+you are if it comes up.
+```
 
-### 4. [r/selfpromotion](https://www.reddit.com/r/selfpromotion/) (31K Members)
-**🟢 Self-promotion: Encouraged**
+That draft fits r/SaaS's rules: no link, no product name, and it is short enough to edit into your own words before you post.
 
-General self-promotion hub. Less engagement than specialized communities but very welcoming.
+## How to promote on Reddit without getting banned
 
-**Best for:** Any type of promotional content
-**Post format:** Direct promotional posts
+1. **Pick 3 to 5 subs where your buyers ask questions**, not where other founders post launches.
+2. **Read the rules page and the sidebar** of each one on the day you post. Check the pinned posts for the weekly or monthly promo thread.
+3. **Comment for two weeks first.** Hidden karma and age filters remove new accounts' posts silently.
+4. **Post in the right place**: the feed in r/SideProject or r/IMadeThis, the thread in r/startups or r/Entrepreneur, the flair in r/indiehackers.
+5. **Write it yourself.** Seven of the 31 rule sets ban AI-written posts.
+6. **Disclose.** r/SaaS, r/nocode and r/buildinpublic require it, and it costs you nothing elsewhere.
+7. **Put the value in the post.** Explain what you built, how and what you learned. r/sideprojects removes posts that push readers to your DMs.
 
-**Top Performing Content Analysis:**
-- **[Crochet artist work showcase](https://reddit.com/r/selfpromotion/comments/1ljfajy/im_a_crochet_artist_and_i_wanna_spread_my_work/)** (51 upvotes, 11 comments)
-- **[Romance novella promotion](https://reddit.com/r/selfpromotion/comments/1l5soqk/page_one_of_romance_is_like_that/)** (44 upvotes, 8 comments)
+## How Toffu fits
 
-**Key Success Factors:**
-- Minimum 20 karma and 7-day account age required
-- Avoid low-effort titles like "check this out"
-- Include detailed descriptions
-- Engage with others' promotional content
+Toffu connects to Reddit for research: it finds the threads where your market asks about your category and summarizes what each person wants ([Reddit in Toffu](https://toffu.ai/tools/reddit)). It drafts answers; a human edits and posts them. For paid reach, Toffu also runs [Reddit Ads campaigns](https://toffu.ai/mcp/reddit-ads) with a confirm step before anything goes live.
 
-### 5. [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur/) (4.8M Members)
-**🟡 Self-promotion: Limited (Thursday threads only)**
+## FAQ
 
-Massive audience but strict promotion rules. Focus on educational content and lessons learned.
+### Is self-promotion allowed on Reddit?
 
-**Best for:** Business stories, startup journeys, entrepreneurial insights
-**Post format:** "How I built..." or "Lessons from building..."
+Yes, where the community's rules allow it. Reddit's sitewide spam policy asks you to be "thoughtful about the frequency of posting" when your posts are mostly links to your own business, and each subreddit adds its own rules. Of the 31 subreddits checked here, 10 allow promotion in the main feed, 10 allow it with conditions, 5 only in a thread, and 6 not at all.
 
-**Critical Rules:**
-- **No direct promotion** outside Thursday threads
-- Requires 10 comment karma within the subreddit to post
-- **AI-generated content banned** (permanent ban risk)
-- Focus on providing value, not selling
-
-**Key Success Factors:**
-- Share specific metrics and insights
-- Focus on lessons learned and failures
-- Engage in comments before posting
-- Use "Thank You Thursday" threads for promotions
+### Which subreddits allow self-promotion without karma?
 
-### 6. [r/coolgithubprojects](https://www.reddit.com/r/coolgithubprojects/) (60K Members)
-**🟢 Self-promotion: Encouraged**
+r/SideProject, r/IMadeThis, r/alphaandbetausers, r/EntrepreneurRideAlong and r/coolgithubprojects publish no karma rule. r/betatests asks for only 2 karma and a 24-hour-old account. Unpublished AutoModerator filters can still remove posts from brand-new accounts.
 
-Specifically designed for sharing GitHub projects. Great for developers and open-source contributors.
+### What happened to r/selfpromotion?
 
-**Best for:** Open-source projects, coding tools, libraries
-**Post format:** Project description with GitHub link
+On 5 December 2026 the Reddit API returns `404` with `reason: banned` for r/selfpromotion, and the same for r/shamelessplug. Reddit has not published a reason. Lists that still recommend them are out of date.
 
-**Top Performing Content Analysis:**
-- **[TEN Framework for multimodal AI agents](https://reddit.com/r/coolgithubprojects/comments/1frc0bj/ten_framework_the_opensource_alternative_to_dify/)** (90 upvotes, 23 comments)
-- **[Lumen CLI tool for Git summaries](https://reddit.com/r/coolgithubprojects/comments/1gpp9a5/my_sideproject_hit_250_stars_in_10_days/)** (65 upvotes, 12 comments)
-- **[Magic-tape YouTube TUI client](https://reddit.com/r/coolgithubprojects/comments/1gh2f7a/magictape_youtube_tui_client_downloader/)** (57 upvotes, 13 comments)
-- **[SQL Noir crime-solving game](https://reddit.com/r/coolgithubprojects/comments/1jthkzy/sql_noir_a_crimesolving_game_that_teaches_you_sql/)** (48 upvotes, 4 comments)
-- **[Ebook2audiobook converter](https://reddit.com/r/coolgithubprojects/comments/1hn5m4l/self_hosted_ebook2audiobook_converter_supports/)** (41 upvotes, 2 comments)
+### What are alternatives to r/IMadeThis and r/SideProject?
 
-**Key Success Factors:**
-- Include clear GitHub documentation
-- Show practical use cases and demos
-- Mention if seeking contributors
-- Use proper title format: [Description] - [Project Name]
+For software: r/sideprojects (72,680 members, use the showcase flair), r/alphaandbetausers (beta products), r/coolgithubprojects (open source on GitHub), r/buildinpublic (progress posts) and r/microsaas (with backstory and numbers). Do not use r/somethingimade for software: it bans apps and websites.
 
-### 7. [r/IMadeThis](https://www.reddit.com/r/IMadeThis/) (18K Members)
-**🟢 Self-promotion: Encouraged**
-
-Focused on personal achievement and pride in creation. Similar to r/somethingimade but smaller community.
-
-**Best for:** Personal projects, creative works, accomplishments
-**Post format:** "I made this..."
-
-**Key Success Factors:**
-- Emphasize personal journey and challenges
-- Show pride in accomplishment
-- Include technical or creative process details
-- Respond to community feedback
-
-### 8. [r/TestMyApp](https://www.reddit.com/r/TestMyApp/) (6K Members)
-**🟢 Self-promotion: Encouraged**
-
-Mobile app focused community. Smaller but highly targeted for app developers.
-
-**Best for:** Mobile apps, web apps seeking user testing
-**Post format:** App testing requests with clear guidelines
-
-**Key Success Factors:**
-- Provide clear testing instructions
-- Offer incentives for detailed feedback
-- State specific feedback needs
-- Follow proper feedback format requirements
-
-### 9. [r/betatests](https://www.reddit.com/r/betatests/) (7K Members)
-**🟢 Self-promotion: Encouraged**
-
-Daily beta testing opportunities. Focused on products in development phase.
-
-**Best for:** Products in beta phase, new features, MVPs
-**Post format:** Use category tags like [opportunity], [strategy], [question]
-
-**Key Success Factors:**
-- Use proper category tags in titles
-- Define clear testing period expectations
-- Explain what testers get in return
-- Set clear feedback expectations
-
-### 10. BONUS: Industry-Specific Communities
-
-**For AI/ML Projects:**
-- **[r/MachineLearning](https://www.reddit.com/r/MachineLearning/)** (3M members) - Weekend non-arxiv links allowed
-- **[r/AI_Agents](https://www.reddit.com/r/AI_Agents/)** (Small but engaged) - AI agent projects encouraged
-- **[r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)** (94K members) - Frequent successful project sharing
-
-**For Content Creators:**
-- **[r/Python](https://www.reddit.com/r/Python/)** (1.2M members) - Python projects welcome
-- **[r/webdev](https://www.reddit.com/r/webdev/)** (2M members) - 10% self-promotion rule
-- **[r/programming](https://www.reddit.com/r/programming/)** (5.8M members) - Strict but allows quality technical content
-
-## What Actually Works: Content Analysis Insights
-
-### High-Performing Content Types:
-1. **Nostalgic tech recreations** (Windows 95 themes, retro interfaces)
-2. **AI/productivity tools** with clear value propositions
-3. **Miniature/detailed crafts** and personal projects
-4. **Educational tools** that teach while entertaining
-5. **Personal story-driven** project launches
-
-### Engagement Patterns:
-- **Visual content** gets 10x more engagement than text-only
-- **Personal struggles/journey** posts generate authentic connections
-- **Immediate usability** drives higher click-through rates
-- **Community participation** before posting increases success rates
-
-### Timing Insights:
-- **Tuesday-Thursday** posts perform better than weekend posts
-- **Morning EST** (8-11 AM) captures peak engagement
-- **Follow-up engagement** within first 2 hours is critical
-
-## Red Flags That Get You Banned
-
-### 1. Spam Behavior
-- ❌ Cross-posting identical content simultaneously
-- ❌ Only posting promotional content without community engagement
-- ❌ Generic promotional messages across multiple subreddits
-
-### 2. Rule Violations
-- ❌ Not reading subreddit-specific guidelines
-- ❌ Posting in wrong community types
-- ❌ Ignoring karma/participation requirements
-
-### 3. Poor Community Engagement
-- ❌ Not responding to comments on your posts
-- ❌ Being defensive about criticism
-- ❌ Failing to provide value beyond promotion
-
-## Advanced Success Strategies
-
-### 1. Community-First Approach
-- Spend 1 week lurking before posting
-- Comment meaningfully on 10+ posts
-- Understand community culture and successful post patterns
-- Build recognizable presence through helpful contributions
-
-### 2. Content Optimization
-- Create Reddit-specific content versions
-- Include comprehensive demo materials
-- Write detailed technical explanations
-- Use community-appropriate language and tone
-
-### 3. Engagement Maximization
-- Respond to every comment within 2 hours
-- Ask follow-up questions to maintain dialogue
-- Offer additional resources and help
-- Cross-link related community discussions
-
-## Measuring Reddit Success
-
-### Key Metrics:
-- **Engagement Rate**: Comments-to-upvote ratio (aim for >0.05)
-- **Click-through Rate**: Use UTM parameters to track
-- **Conversion Quality**: Reddit traffic often has higher intent
-- **Community Growth**: Profile followers and repeat interactions
-
-### Tools for Tracking:
-- Google Analytics with Reddit-specific UTM codes
-- Reddit's native analytics for promoted posts
-- Social listening tools for mention tracking
-- Custom landing pages for Reddit traffic attribution
-
-## Quick Action Framework
-
-**Week 1**: Research and engage
-- Join 3-5 relevant subreddits
-- Read rules and successful post examples
-- Comment on 20+ posts providing value
-
-**Week 2**: Content preparation
-- Create Reddit-specific content versions
-- Prepare demo videos/GIFs
-- Write community-appropriate descriptions
-
-**Week 3**: Strategic posting
-- Post to 2-3 most relevant subreddits
-- Stagger posts across different days
-- Engage actively with all responses
-
-**Week 4**: Analyze and optimize
-- Review performance metrics
-- Identify successful content patterns
-- Plan follow-up content strategy
-
-Reddit self-promotion success requires genuine community participation, high-quality content, and strategic patience. Focus on providing value first, and the promotional benefits will follow naturally.
-
-*Ready to start promoting on Reddit? Choose 2-3 subreddits that align with your project, spend time understanding their communities, and create content that genuinely helps solve problems for their members.*
-
----
-
-*Looking to expand your social media strategy beyond Reddit? Learn how to [set up automated social listening with AI tools](https://toffu.ai/blog/how-to-use-ai-automation-for-social-listening) to monitor conversations across all platforms and identify engagement opportunities.*
+### Can I use ChatGPT or another AI to write my Reddit posts?
+
+Not in 7 of the 31 subreddits checked here, including r/SaaS, r/Entrepreneur and r/marketing, where it can mean a ban. Use AI to find threads and check rules, then write the post yourself.
+
+### What is the 9:1 rule on Reddit?
+
+It means at most 1 in 10 of your posts and comments should be about something you own. Several subs write it into their rules: r/AI_Agents ("one out of ten posts/comments"), r/webdev (it refers to "the Reddit 9:1 rule") and r/InternetIsBeautiful (90% of your recent activity must have nothing to do with your site).
